@@ -1,0 +1,1965 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Auto-Serwis Słubice – warsztat samochodowy i wulkanizacja | Wycena przed naprawą</title>
+<meta name="description" content="Auto-Serwis Słubice: mechanika, diagnostyka komputerowa, serwis klimatyzacji, wymiana opon. Szybkie terminy, gwarancja na części, uczciwa wycena przed naprawą. Zadzwoń: +48 000 000 000.">
+<meta name="theme-color" content="#09090b">
+<meta name="format-detection" content="telephone=yes">
+<meta property="og:title" content="Auto-Serwis Słubice – warsztat i wulkanizacja">
+<meta property="og:description" content="Szybkie terminy, gwarancja na części, uczciwa wycena przed naprawą.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23ff5a1f'/><circle cx='50' cy='50' r='26' fill='none' stroke='white' stroke-width='9'/><circle cx='50' cy='50' r='7' fill='white'/></svg>">
+
+<!-- ===================== DANE STRUKTURALNE (SEO) ===================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Auto-Serwis Słubice",
+  "telephone": "+48000000000",
+  "email": "kontakt@auto-serwis-slubice.pl",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Przykładowa 12",
+    "addressLocality": "Słubice",
+    "postalCode": "69-100",
+    "addressCountry": "PL"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "13:00"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy dostanę wycenę przed rozpoczęciem naprawy?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tak. Zawsze najpierw diagnoza i kosztorys. Prace dodatkowe wykonujemy wyłącznie po Twojej akceptacji." }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak długo trwa wymiana opon?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Zwykle około 30–45 minut dla kompletu czterech kół, o ile wcześniej umówisz wizytę." }
+    },
+    {
+      "@type": "Question",
+      "name": "Czym można zapłacić?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Gotówką, kartą i BLIK-iem. Na życzenie wystawiamy fakturę VAT." }
+    }
+  ]
+}
+</script>
+
+<!-- ===================== TAILWIND (CDN) ===================== -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:    '#09090b',
+          panel:  '#111114',
+          panel2: '#18181d',
+          line:   '#26262e',
+          accent: '#ff5a1f',
+          accent2:'#ff2d3d',
+          amber:  '#ffb020'
+        },
+        fontFamily: {
+          sans:    ['Inter', 'system-ui', 'sans-serif'],
+          display: ['Oswald', 'Impact', 'sans-serif']
+        },
+        keyframes: {
+          spin360: { to: { transform: 'rotate(360deg)' } },
+          marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
+          floaty:  { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+          pulseRing: {
+            '0%':   { boxShadow: '0 0 0 0 rgba(255,90,31,.55)' },
+            '70%':  { boxShadow: '0 0 0 14px rgba(255,90,31,0)' },
+            '100%': { boxShadow: '0 0 0 0 rgba(255,90,31,0)' }
+          },
+          toastIn: {
+            from: { opacity: 0, transform: 'translate(-50%, 16px)' },
+            to:   { opacity: 1, transform: 'translate(-50%, 0)' }
+          }
+        },
+        animation: {
+          spin360:   'spin360 14s linear infinite',
+          marquee:   'marquee 30s linear infinite',
+          floaty:    'floaty 6s ease-in-out infinite',
+          pulseRing: 'pulseRing 2.2s infinite',
+          toastIn:   'toastIn .35s ease both'
+        }
+      }
+    }
+  };
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- ===================== WŁASNE STYLE ===================== -->
+<style>
+  /* ---------- Baza ---------- */
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background: #09090b;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: #ff5a1f;
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ffb020;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  /* ---------- Gradienty ---------- */
+  .grad {
+    background: linear-gradient(95deg, #ffb020, #ff5a1f 45%, #ff2d3d);
+  }
+
+  .grad-text {
+    background: linear-gradient(95deg, #ffb020, #ff5a1f 45%, #ff2d3d);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-bg {
+    background:
+      radial-gradient(60% 50% at 85% 0%, rgba(255, 90, 31, .28), transparent 70%),
+      radial-gradient(50% 45% at 0% 100%, rgba(255, 45, 61, .18), transparent 70%),
+      linear-gradient(#09090b, #09090b);
+  }
+
+  .grid-lines {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(ellipse at 70% 30%, #000 0%, transparent 70%);
+            mask-image: radial-gradient(ellipse at 70% 30%, #000 0%, transparent 70%);
+  }
+
+  .hazard {
+    background: repeating-linear-gradient(-45deg, #ff5a1f 0 14px, #09090b 14px 28px);
+  }
+
+  .noise::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: .035;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* ---------- Karty ---------- */
+  .card {
+    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 90, 31, .65);
+    box-shadow: 0 18px 40px -18px rgba(255, 90, 31, .45);
+  }
+
+  .card-static {
+    border: 1px solid #26262e;
+    background: #111114;
+    border-radius: 1.5rem;
+  }
+
+  /* ---------- Animacja pojawiania się ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+  }
+
+  .reveal.in {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-d1 { transition-delay: .08s; }
+  .reveal-d2 { transition-delay: .16s; }
+  .reveal-d3 { transition-delay: .24s; }
+
+  /* ---------- Nawigacja ---------- */
+  .nav-link {
+    position: relative;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    height: 2px;
+    width: 0;
+    background: #ff5a1f;
+    transition: width .25s;
+  }
+
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    width: 100%;
+  }
+
+  .nav-link.active {
+    color: #fff;
+  }
+
+  /* ---------- Zakładki ---------- */
+  .tab {
+    flex-shrink: 0;
+    border: 1px solid #26262e;
+    background: #18181d;
+    border-radius: 9999px;
+    padding: .5rem 1rem;
+    font-size: .875rem;
+    font-weight: 600;
+    transition: background .2s, color .2s, border-color .2s;
+  }
+
+  .tab:hover {
+    border-color: #ff5a1f;
+  }
+
+  .tab[aria-selected="true"] {
+    background: linear-gradient(95deg, #ff5a1f, #ff2d3d);
+    color: #fff;
+    border-color: transparent;
+  }
+
+  /* ---------- FAQ ---------- */
+  details > summary {
+    list-style: none;
+    cursor: pointer;
+  }
+
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details[open] .chev {
+    transform: rotate(180deg);
+  }
+
+  details[open] {
+    border-color: rgba(255, 90, 31, .5);
+  }
+
+  /* ---------- Przewijane listy ---------- */
+  .snap {
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .snap::-webkit-scrollbar {
+    display: none;
+  }
+
+  .snap > * {
+    scroll-snap-align: center;
+  }
+
+  /* ---------- Pola formularza ---------- */
+  .field {
+    width: 100%;
+    border-radius: .75rem;
+    background: #09090b;
+    border: 1px solid #26262e;
+    padding: .875rem 1rem;
+    font-size: 1rem;
+    color: #fff;
+    transition: border-color .2s, box-shadow .2s;
+  }
+
+  .field::placeholder {
+    color: rgba(255, 255, 255, .3);
+  }
+
+  .field:focus {
+    outline: none;
+    border-color: #ff5a1f;
+    box-shadow: 0 0 0 3px rgba(255, 90, 31, .25);
+  }
+
+  .field.invalid {
+    border-color: #ff2d3d;
+    box-shadow: 0 0 0 3px rgba(255, 45, 61, .2);
+  }
+
+  select.field {
+    appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23ff5a1f' stroke-width='2.5' stroke-linecap='round'><path d='M6 9l6 6 6-6'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right .9rem center;
+    padding-right: 2.5rem;
+  }
+
+  .label {
+    display: block;
+    font-size: .875rem;
+    font-weight: 500;
+    margin-bottom: .5rem;
+  }
+
+  /* ---------- Suwak / radio w kalkulatorze ---------- */
+  .chip {
+    position: relative;
+  }
+
+  .chip input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    cursor: pointer;
+  }
+
+  .chip span {
+    display: block;
+    border: 1px solid #26262e;
+    background: #09090b;
+    border-radius: .75rem;
+    padding: .7rem .9rem;
+    font-size: .875rem;
+    font-weight: 600;
+    text-align: center;
+    transition: border-color .2s, background .2s;
+  }
+
+  .chip input:checked + span {
+    border-color: #ff5a1f;
+    background: rgba(255, 90, 31, .12);
+    color: #fff;
+  }
+
+  .chip input:focus-visible + span {
+    outline: 2px solid #ffb020;
+    outline-offset: 2px;
+  }
+
+  /* ---------- Pasek postępu przewijania ---------- */
+  #progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    z-index: 100;
+    background: linear-gradient(90deg, #ffb020, #ff5a1f, #ff2d3d);
+    transition: width .1s linear;
+  }
+
+  /* ---------- Checklista ---------- */
+  .check-list li {
+    position: relative;
+    padding-left: 1.6rem;
+    font-size: .9rem;
+    color: rgba(255, 255, 255, .72);
+  }
+
+  .check-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: .35rem;
+    width: .9rem;
+    height: .9rem;
+    border-radius: 9999px;
+    background: linear-gradient(95deg, #ffb020, #ff5a1f);
+    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20 6L9 17l-5-5' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/></svg>") center / contain no-repeat;
+            mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20 6L9 17l-5-5' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/></svg>") center / contain no-repeat;
+  }
+
+  /* ---------- Linia procesu ---------- */
+  .process-line {
+    position: absolute;
+    left: 2.2rem;
+    top: 1rem;
+    bottom: 1rem;
+    width: 2px;
+    background: linear-gradient(#ff5a1f, #ff2d3d 60%, transparent);
+  }
+
+  /* ---------- Toast ---------- */
+  #toast {
+    position: fixed;
+    left: 50%;
+    bottom: 6.5rem;
+    transform: translateX(-50%);
+    z-index: 120;
+    max-width: calc(100vw - 2rem);
+  }
+
+  /* ---------- Dolny pasek mobilny ---------- */
+  .pb-safe {
+    padding-bottom: calc(env(safe-area-inset-bottom) + .5rem);
+  }
+
+  @media (max-width: 767px) {
+    body {
+      padding-bottom: 5rem;
+    }
+  }
+
+  /* ---------- Ograniczenie ruchu ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ---------- Wydruk ---------- */
+  @media print {
+    header, #promo, .mobile-bar, #to-top, #progress, #toast, iframe, form { display: none !important; }
+    body { background: #fff; color: #000; padding: 0; }
+    * { color: #000 !important; background: transparent !important; box-shadow: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+  }
+</style>
+</head>
+
+<body class="font-sans text-white antialiased overflow-x-hidden">
+
+<a href="#uslugi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:bg-accent focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Przejdź do treści</a>
+<div id="progress" aria-hidden="true"></div>
+
+<!-- ============================================================
+     BANER SEZONOWY
+     ============================================================ -->
+<div id="promo" class="relative z-[60] grad text-white text-sm font-semibold">
+  <div class="max-w-6xl mx-auto px-4 py-2 pr-10 text-center">
+    ❄️ Sezon zimowy: wymiana opon już od <strong>100 zł</strong> – zapisz się, zanim spadnie śnieg.
+    <a href="#kontakt" class="underline underline-offset-2 ml-1 whitespace-nowrap">Umów termin →</a>
+  </div>
+  <button id="promo-close" aria-label="Zamknij baner" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full hover:bg-black/20 flex items-center justify-center">✕</button>
+</div>
+
+<!-- ============================================================
+     NAWIGACJA
+     ============================================================ -->
+<header id="header" class="sticky top-0 z-50 transition-all duration-300 border-b border-transparent">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Główna nawigacja">
+
+    <a href="#top" class="flex items-center gap-2.5 font-display uppercase text-lg sm:text-xl tracking-wide">
+      <span class="w-9 h-9 rounded-xl grad flex items-center justify-center shadow-lg shadow-accent/30">
+        <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round">
+          <circle cx="12" cy="12" r="8"/>
+          <circle cx="12" cy="12" r="2"/>
+          <path d="M12 4v6M12 14v6M4 12h6M14 12h6" stroke-width="1.6"/>
+        </svg>
+      </span>
+      <span>Auto-Serwis <span class="grad-text">Słubice</span></span>
+    </a>
+
+    <ul class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/75">
+      <li><a class="nav-link hover:text-white" href="#uslugi">Usługi</a></li>
+      <li><a class="nav-link hover:text-white" href="#pakiety">Pakiety</a></li>
+      <li><a class="nav-link hover:text-white" href="#cennik">Cennik</a></li>
+      <li><a class="nav-link hover:text-white" href="#kalkulator">Kalkulator</a></li>
+      <li><a class="nav-link hover:text-white" href="#proces">Jak działamy</a></li>
+      <li><a class="nav-link hover:text-white" href="#opinie">Opinie</a></li>
+      <li><a class="nav-link hover:text-white" href="#faq">FAQ</a></li>
+      <li><a class="nav-link hover:text-white" href="#kontakt">Kontakt</a></li>
+    </ul>
+
+    <div class="flex items-center gap-2">
+      <a href="tel:+48000000000" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl grad font-bold text-sm shadow-lg shadow-accent/25 hover:brightness-110 transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+        +48 000 000 000
+      </a>
+      <button id="menu-btn" class="lg:hidden w-11 h-11 rounded-xl border border-line bg-panel flex items-center justify-center" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path id="b1" d="M4 7h16" style="transform-origin:center;transition:transform .3s"/>
+          <path id="b2" d="M4 12h16" style="transition:opacity .2s"/>
+          <path id="b3" d="M4 17h16" style="transform-origin:center;transition:transform .3s"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="lg:hidden overflow-hidden transition-all duration-300 bg-ink/95 backdrop-blur border-b border-line" style="max-height:0">
+    <ul class="px-4 py-2 text-lg font-medium">
+      <li><a class="m-link block py-3.5 border-b border-line" href="#uslugi">Usługi</a></li>
+      <li><a class="m-link block py-3.5 border-b border-line" href="#pakiety">Pakiety przeglądów</a></li>
+      <li><a class="m-link block py-3.5 border-b border-line" href="#cennik">Cennik</a></li>
+      <li><a class="m-link block py-3.5 border-b border-line" href="#kalkulator">Kalkulator kosztów</a></li>
+      <li><a class="m-link block py-3.5 border-b border-line" href="#proces">Jak działamy</a></li>
+      <li><a class="m-link block py-3.5 border-b border-line" href="#opinie">Opinie</a></li>
+      <li><a class="m-link block py-3.5 border-b border-line" href="#faq">FAQ</a></li>
+      <li><a class="m-link block py-3.5" href="#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="px-4 pb-4">
+      <a href="tel:+48000000000" class="block text-center py-3.5 rounded-xl grad font-bold">📞 Zadzwoń: +48 000 000 000</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero-bg relative overflow-hidden noise">
+  <div class="grid-lines absolute inset-0"></div>
+
+  <div class="relative max-w-6xl mx-auto px-4 pt-12 pb-16 sm:pt-20 sm:pb-24 grid lg:grid-cols-12 gap-10 items-center">
+
+    <div class="lg:col-span-7">
+      <div class="inline-flex items-center gap-2.5 rounded-full border border-line bg-panel/80 px-3.5 py-1.5 text-xs sm:text-sm">
+        <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-zinc-500"></span>
+        <span id="status-text" class="font-semibold text-white/90">Sprawdzam godziny…</span>
+      </div>
+
+      <h1 class="font-display uppercase text-[2.6rem] leading-[1.02] sm:text-6xl lg:text-7xl mt-5">
+        Auto w <span class="grad-text">dobrych rękach.</span><br>
+        Naprawa bez <span class="grad-text">niespodzianek.</span>
+      </h1>
+
+      <p class="mt-6 text-white/70 text-base sm:text-lg max-w-xl leading-relaxed">
+        Lokalny warsztat i wulkanizacja w Słubicach. Najpierw diagnoza i jasna wycena, potem naprawa – dopiero po Twojej zgodzie. Szybkie terminy, gwarancja na części.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="tel:+48000000000" class="group inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl grad font-extrabold text-base sm:text-lg shadow-xl shadow-accent/30 hover:brightness-110 active:scale-[.98] transition animate-pulseRing">
+          <svg class="w-5 h-5 group-hover:rotate-12 transition" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          Zadzwoń teraz: +48 000 000 000
+        </a>
+        <a href="#kontakt" class="inline-flex items-center justify-center px-6 py-4 rounded-2xl border border-white/20 bg-white/5 font-bold text-base sm:text-lg hover:border-accent hover:bg-accent/10 transition">
+          Umów wizytę →
+        </a>
+      </div>
+
+      <ul class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm text-white/70">
+        <li class="flex items-center gap-2"><span class="grad w-5 h-5 rounded-full text-[11px] flex items-center justify-center text-white">✓</span> Wycena przed naprawą</li>
+        <li class="flex items-center gap-2"><span class="grad w-5 h-5 rounded-full text-[11px] flex items-center justify-center text-white">✓</span> Gwarancja na części</li>
+        <li class="flex items-center gap-2"><span class="grad w-5 h-5 rounded-full text-[11px] flex items-center justify-center text-white">✓</span> Terminy nawet na jutro</li>
+      </ul>
+
+      <!-- Szybkie oddzwonienie -->
+      <form id="callback-form" class="mt-8 max-w-md rounded-2xl border border-line bg-panel/80 backdrop-blur p-4" novalidate>
+        <label for="cb-phone" class="block text-sm font-semibold mb-2">📲 Nie masz czasu? Zostaw numer – oddzwonimy</label>
+        <div class="flex gap-2">
+          <input id="cb-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Twój numer telefonu" class="field !py-3">
+          <button type="submit" class="shrink-0 rounded-xl grad px-5 font-bold hover:brightness-110 transition">Oddzwoń</button>
+        </div>
+        <p id="cb-msg" class="hidden mt-2 text-xs" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <!-- Ilustracja koła -->
+    <div class="lg:col-span-5 relative flex justify-center">
+      <div class="absolute inset-0 m-auto w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-accent/25 blur-3xl"></div>
+      <div class="relative animate-floaty">
+        <svg viewBox="0 0 400 400" class="w-64 sm:w-96 h-auto drop-shadow-[0_20px_40px_rgba(255,90,31,.35)]" role="img" aria-label="Ilustracja koła samochodowego">
+          <defs>
+            <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffb020"/>
+              <stop offset=".5" stop-color="#ff5a1f"/>
+              <stop offset="1" stop-color="#ff2d3d"/>
+            </linearGradient>
+            <radialGradient id="tire" cx=".5" cy=".5" r=".5">
+              <stop offset=".78" stop-color="#1b1b20"/>
+              <stop offset="1" stop-color="#0c0c0f"/>
+            </radialGradient>
+          </defs>
+          <circle cx="200" cy="200" r="190" fill="url(#tire)" stroke="#2a2a32" stroke-width="3"/>
+          <g class="animate-spin360" style="transform-origin:200px 200px">
+            <g stroke="#2a2a32" stroke-width="6" stroke-linecap="round">
+              <path d="M200 14v22M200 364v22M14 200h22M364 200h22M69 69l16 16M315 315l16 16M69 331l16-16M315 85l16-16"/>
+            </g>
+          </g>
+          <circle cx="200" cy="200" r="132" fill="none" stroke="url(#rim)" stroke-width="10"/>
+          <g class="animate-spin360" style="transform-origin:200px 200px;animation-duration:9s">
+            <g stroke="url(#rim)" stroke-width="16" stroke-linecap="round">
+              <path d="M200 200L200 80M200 200L285 115M200 200L320 200M200 200L285 285M200 200L200 320M200 200L115 285M200 200L80 200M200 200L115 115"/>
+            </g>
+            <circle cx="200" cy="200" r="34" fill="#111114" stroke="url(#rim)" stroke-width="6"/>
+            <g fill="#ffb020">
+              <circle cx="200" cy="184" r="4.5"/>
+              <circle cx="216" cy="200" r="4.5"/>
+              <circle cx="200" cy="216" r="4.5"/>
+              <circle cx="184" cy="200" r="4.5"/>
+            </g>
+          </g>
+        </svg>
+
+        <div class="absolute -bottom-3 -left-2 sm:-left-8 rounded-2xl border border-line bg-panel/95 backdrop-blur px-4 py-3 shadow-xl">
+          <div class="flex items-center gap-2"><span class="text-amber text-lg tracking-wider">★★★★★</span><span class="font-bold">4,9</span></div>
+          <div class="text-xs text-white/55">ocena klientów</div>
+        </div>
+
+        <div class="hidden sm:block absolute -top-2 -right-4 rounded-2xl border border-line bg-panel/95 backdrop-blur px-4 py-3 shadow-xl">
+          <div class="font-display text-2xl grad-text">0 zł</div>
+          <div class="text-xs text-white/55">za wycenę przed naprawą</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hazard h-2.5 opacity-90"></div>
+</section>
+
+<!-- ============================================================
+     MARKI
+     ============================================================ -->
+<section aria-label="Obsługiwane marki" class="border-b border-line bg-panel/50 overflow-hidden">
+  <div class="py-5 flex whitespace-nowrap">
+    <div class="flex animate-marquee shrink-0 items-center gap-12 pr-12 font-display uppercase tracking-widest text-white/35 text-lg">
+      <span>Volkswagen</span><span>•</span><span>Opel</span><span>•</span><span>Ford</span><span>•</span><span>Toyota</span><span>•</span><span>Skoda</span><span>•</span><span>Audi</span><span>•</span><span>BMW</span><span>•</span><span>Renault</span><span>•</span><span>Peugeot</span><span>•</span><span>Citroën</span><span>•</span><span>Fiat</span><span>•</span><span>Mercedes</span><span>•</span><span>Honda</span><span>•</span><span>Mazda</span><span>•</span>
+      <span>Volkswagen</span><span>•</span><span>Opel</span><span>•</span><span>Ford</span><span>•</span><span>Toyota</span><span>•</span><span>Skoda</span><span>•</span><span>Audi</span><span>•</span><span>BMW</span><span>•</span><span>Renault</span><span>•</span><span>Peugeot</span><span>•</span><span>Citroën</span><span>•</span><span>Fiat</span><span>•</span><span>Mercedes</span><span>•</span><span>Honda</span><span>•</span><span>Mazda</span><span>•</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATYSTYKI
+     ============================================================ -->
+<section class="py-12 sm:py-16" aria-label="Nasze liczby">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-4">
+    <div class="reveal rounded-2xl border border-line bg-panel p-5 sm:p-7 text-center">
+      <div class="font-display text-4xl sm:text-5xl grad-text"><span data-count="15">0</span>+</div>
+      <div class="text-xs sm:text-sm text-white/55 mt-1">lat doświadczenia</div>
+    </div>
+    <div class="reveal reveal-d1 rounded-2xl border border-line bg-panel p-5 sm:p-7 text-center">
+      <div class="font-display text-4xl sm:text-5xl grad-text"><span data-count="5000">0</span>+</div>
+      <div class="text-xs sm:text-sm text-white/55 mt-1">obsłużonych aut</div>
+    </div>
+    <div class="reveal reveal-d2 rounded-2xl border border-line bg-panel p-5 sm:p-7 text-center">
+      <div class="font-display text-4xl sm:text-5xl grad-text"><span data-count="98">0</span>%</div>
+      <div class="text-xs sm:text-sm text-white/55 mt-1">poleceń od klientów</div>
+    </div>
+    <div class="reveal reveal-d3 rounded-2xl border border-line bg-panel p-5 sm:p-7 text-center">
+      <div class="font-display text-4xl sm:text-5xl grad-text"><span data-count="12">0</span> m-cy</div>
+      <div class="text-xs sm:text-sm text-white/55 mt-1">gwarancji na części*</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     USŁUGI
+     ============================================================ -->
+<section id="uslugi" class="py-14 sm:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Co robimy</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Wszystko dla Twojego auta <span class="grad-text">w jednym miejscu</span></h2>
+      <p class="text-white/60 mt-3">Od drobnych napraw po poważne usterki. Pracujemy na sprawdzonych częściach i płynach, a każdą pracę opisujemy w zrozumiały sposób.</p>
+    </div>
+
+    <div class="mt-10 grid sm:grid-cols-2 gap-5">
+
+      <article class="card reveal rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <div class="flex items-start justify-between">
+          <div class="w-14 h-14 rounded-2xl bg-accent/15 text-accent flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
+          </div>
+          <span class="font-display text-5xl text-white/[.06]">01</span>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Mechanika ogólna</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Przeglądy okresowe i naprawy: od wymiany oleju po remont zawieszenia. Dbamy o to, by auto było bezpieczne i niezawodne.</p>
+        <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-white/75">
+          <li>• Olej i filtry</li><li>• Hamulce</li><li>• Zawieszenie</li><li>• Rozrząd</li><li>• Sprzęgło</li><li>• Układ wydechowy</li>
+        </ul>
+        <button type="button" data-prefill="Mechanika ogólna" class="prefill mt-6 text-accent font-semibold text-sm hover:underline">Umów tę usługę →</button>
+      </article>
+
+      <article class="card reveal reveal-d1 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <div class="flex items-start justify-between">
+          <div class="w-14 h-14 rounded-2xl bg-accent/15 text-accent flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 11l2.5-3 2.5 4 2-2 2 1"/></svg>
+          </div>
+          <span class="font-display text-5xl text-white/[.06]">02</span>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Diagnostyka komputerowa</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Świeci kontrolka? Auto szarpie lub dymi? Znajdziemy przyczynę zamiast wymieniać części „na ślepo”.</p>
+        <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-white/75">
+          <li>• Odczyt błędów</li><li>• Kasowanie kontrolek</li><li>• Testy czujników</li><li>• Pomiary parametrów</li>
+        </ul>
+        <button type="button" data-prefill="Diagnostyka komputerowa" class="prefill mt-6 text-accent font-semibold text-sm hover:underline">Umów tę usługę →</button>
+      </article>
+
+      <article class="card reveal rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <div class="flex items-start justify-between">
+          <div class="w-14 h-14 rounded-2xl bg-accent/15 text-accent flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5L4.9 17.5M2 12h20"/></svg>
+          </div>
+          <span class="font-display text-5xl text-white/[.06]">03</span>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Serwis klimatyzacji</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Chłód latem, szybkie osuszanie szyb jesienią. Sprawdzimy szczelność, skuteczność chłodzenia i stan filtra kabinowego.</p>
+        <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-white/75">
+          <li>• Napełnianie czynnika</li><li>• Odgrzybianie</li><li>• Test szczelności</li><li>• Filtr kabinowy</li>
+        </ul>
+        <button type="button" data-prefill="Serwis klimatyzacji" class="prefill mt-6 text-accent font-semibold text-sm hover:underline">Umów tę usługę →</button>
+      </article>
+
+      <article class="card reveal reveal-d1 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <div class="flex items-start justify-between">
+          <div class="w-14 h-14 rounded-2xl bg-accent/15 text-accent flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg>
+          </div>
+          <span class="font-display text-5xl text-white/[.06]">04</span>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Wulkanizacja i wymiana opon</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Sezonowa wymiana bez kolejek, jeśli wcześniej się umówisz. Dbamy o bezpieczeństwo i komfort jazdy na każdej nawierzchni.</p>
+        <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-white/75">
+          <li>• Wymiana i wyważanie</li><li>• Naprawa przebić</li><li>• Geometria kół</li><li>• Przechowywanie opon</li>
+        </ul>
+        <button type="button" data-prefill="Wulkanizacja i wymiana opon" class="prefill mt-6 text-accent font-semibold text-sm hover:underline">Umów tę usługę →</button>
+      </article>
+    </div>
+
+    <!-- Dodatkowe usługi -->
+    <div class="reveal mt-8 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+      <h3 class="font-display uppercase text-xl">Robimy też</h3>
+      <div class="mt-4 flex flex-wrap gap-2.5 text-sm">
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Wymiana akumulatora</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Wymiana żarówek</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Wymiana wycieraczek</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Wymiana płynów</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Naprawa układu chłodzenia</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Wymiana świec i cewek</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Przegląd przed przeglądem technicznym</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Pomoc w doborze opon</span>
+        <span class="rounded-full border border-line bg-ink px-3.5 py-1.5">Przechowywanie kół</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PAKIETY
+     ============================================================ -->
+<section id="pakiety" class="py-14 sm:py-20 bg-panel/60 border-y border-line">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Pakiety przeglądów</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Gotowe zestawy <span class="grad-text">w stałej cenie</span></h2>
+      <p class="text-white/60 mt-3">Nie wiesz, od czego zacząć? Wybierz pakiet. Wszystko sprawdzimy w jednej wizycie, a po przeglądzie dostaniesz krótki raport.</p>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-3 gap-5 items-stretch">
+
+      <article class="card reveal rounded-3xl border border-line bg-ink p-7 flex flex-col">
+        <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Przed zimą</p>
+        <h3 class="font-display uppercase text-2xl mt-1">Przegląd zimowy</h3>
+        <p class="mt-4"><span class="text-white/50 text-sm">od</span> <span class="font-display text-5xl grad-text">149</span> <span class="text-white/60">zł</span></p>
+        <ul class="check-list mt-5 space-y-2.5 flex-1">
+          <li>Kontrola akumulatora i alternatora</li>
+          <li>Test płynów: chłodniczy, hamulcowy, spryskiwaczy</li>
+          <li>Kontrola oświetlenia i wycieraczek</li>
+          <li>Stan hamulców i ogumienia</li>
+          <li>Sprawdzenie ogrzewania i nawiewu</li>
+        </ul>
+        <button type="button" data-prefill="Pakiet: Przegląd zimowy" class="prefill mt-7 w-full rounded-xl border border-white/20 py-3.5 font-bold hover:border-accent hover:bg-accent/10 transition">Wybieram ten pakiet</button>
+      </article>
+
+      <article class="card reveal reveal-d1 relative rounded-3xl border-2 border-accent bg-ink p-7 flex flex-col shadow-2xl shadow-accent/20">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 grad rounded-full px-4 py-1 text-xs font-extrabold uppercase tracking-wider">Najczęściej wybierany</span>
+        <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Przed zakupem</p>
+        <h3 class="font-display uppercase text-2xl mt-1">Kontrola używanego auta</h3>
+        <p class="mt-4"><span class="text-white/50 text-sm">od</span> <span class="font-display text-5xl grad-text">199</span> <span class="text-white/60">zł</span></p>
+        <ul class="check-list mt-5 space-y-2.5 flex-1">
+          <li>Pełna diagnostyka komputerowa</li>
+          <li>Kontrola zawieszenia i układu kierowniczego</li>
+          <li>Stan hamulców i tarcz</li>
+          <li>Wycieki płynów i stan silnika</li>
+          <li>Ocena stanu ogumienia</li>
+          <li>Krótki raport z listą uwag</li>
+        </ul>
+        <button type="button" data-prefill="Pakiet: Kontrola używanego auta" class="prefill mt-7 w-full rounded-xl grad py-3.5 font-extrabold shadow-lg shadow-accent/30 hover:brightness-110 transition">Wybieram ten pakiet</button>
+      </article>
+
+      <article class="card reveal reveal-d2 rounded-3xl border border-line bg-ink p-7 flex flex-col">
+        <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Przed urlopem</p>
+        <h3 class="font-display uppercase text-2xl mt-1">Przegląd przed wyjazdem</h3>
+        <p class="mt-4"><span class="text-white/50 text-sm">od</span> <span class="font-display text-5xl grad-text">249</span> <span class="text-white/60">zł</span></p>
+        <ul class="check-list mt-5 space-y-2.5 flex-1">
+          <li>Wymiana oleju i filtra (robocizna)</li>
+          <li>Kontrola i test klimatyzacji</li>
+          <li>Stan hamulców i zawieszenia</li>
+          <li>Kontrola ogumienia i ciśnienia</li>
+          <li>Sprawdzenie układu chłodzenia</li>
+        </ul>
+        <button type="button" data-prefill="Pakiet: Przegląd przed wyjazdem" class="prefill mt-7 w-full rounded-xl border border-white/20 py-3.5 font-bold hover:border-accent hover:bg-accent/10 transition">Wybieram ten pakiet</button>
+      </article>
+    </div>
+    <p class="mt-5 text-xs text-white/40">* Ceny orientacyjne, bez kosztu części i materiałów eksploatacyjnych. Zakres może się różnić w zależności od auta.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CENNIK
+     ============================================================ -->
+<section id="cennik" class="py-14 sm:py-20">
+  <div class="max-w-4xl mx-auto px-4">
+
+    <div class="reveal">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Przejrzyste ceny</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Orientacyjny cennik</h2>
+      <p class="text-white/60 mt-3">Kwoty są poglądowe i zależą od marki oraz modelu. Dokładną wycenę podajemy zawsze przed rozpoczęciem pracy.</p>
+    </div>
+
+    <div class="reveal mt-7 flex flex-col sm:flex-row sm:items-center gap-4">
+      <div class="flex gap-2 overflow-x-auto snap pb-1 flex-1" role="tablist" aria-label="Kategorie cennika">
+        <button class="tab" role="tab" aria-selected="true"  data-cat="all">Wszystkie</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="mech">Mechanika</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="diag">Diagnostyka</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="klima">Klimatyzacja</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="opony">Opony</button>
+      </div>
+      <div class="relative sm:w-64">
+        <label for="price-search" class="sr-only">Szukaj w cenniku</label>
+        <input id="price-search" type="search" placeholder="Szukaj usługi…" class="field !py-2.5 !pl-10">
+        <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-white/40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </div>
+    </div>
+
+    <div class="reveal mt-5 overflow-hidden rounded-2xl border border-line bg-ink">
+      <table class="w-full text-left">
+        <caption class="sr-only">Orientacyjny cennik usług</caption>
+        <thead class="bg-panel2 text-white/60 uppercase text-xs tracking-wider">
+          <tr>
+            <th scope="col" class="px-4 sm:px-6 py-3.5 font-semibold">Usługa</th>
+            <th scope="col" class="px-4 sm:px-6 py-3.5 font-semibold text-right">Cena od</th>
+          </tr>
+        </thead>
+        <tbody id="price-body" class="divide-y divide-line text-sm sm:text-base">
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana oleju i filtra oleju <span class="text-white/40">(robocizna)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">60 zł</td></tr>
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana filtra powietrza i kabinowego</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">40 zł</td></tr>
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana klocków hamulcowych <span class="text-white/40">(oś)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">120 zł</td></tr>
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana tarcz i klocków <span class="text-white/40">(oś)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">180 zł</td></tr>
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana rozrządu <span class="text-white/40">(robocizna)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">600 zł</td></tr>
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana amortyzatorów <span class="text-white/40">(oś)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">200 zł</td></tr>
+          <tr data-cat="mech"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana akumulatora</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">40 zł</td></tr>
+          <tr data-cat="diag"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Diagnostyka komputerowa</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">100 zł</td></tr>
+          <tr data-cat="diag"  class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Przegląd przed zakupem auta</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">150 zł</td></tr>
+          <tr data-cat="klima" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Napełnienie klimatyzacji + odgrzybianie</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">200 zł</td></tr>
+          <tr data-cat="klima" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Test szczelności układu</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">80 zł</td></tr>
+          <tr data-cat="opony" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wymiana opon <span class="text-white/40">(komplet 4 kół)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">100 zł</td></tr>
+          <tr data-cat="opony" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Wyważanie kół <span class="text-white/40">(komplet)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">60 zł</td></tr>
+          <tr data-cat="opony" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Naprawa przebitej opony</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">40 zł</td></tr>
+          <tr data-cat="opony" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Ustawienie geometrii kół</td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">150 zł</td></tr>
+          <tr data-cat="opony" class="hover:bg-white/[.03]"><td class="px-4 sm:px-6 py-4">Przechowywanie kompletu kół <span class="text-white/40">(sezon)</span></td><td class="px-4 sm:px-6 py-4 text-right font-bold text-accent whitespace-nowrap">120 zł</td></tr>
+        </tbody>
+      </table>
+      <p id="price-empty" class="hidden px-6 py-8 text-center text-white/50">Nic nie znaleziono. Zadzwoń, a doradzimy: +48 000 000 000.</p>
+    </div>
+    <p class="mt-4 text-xs text-white/40">* Ceny brutto, bez kosztu części. Gwarancja zależy od rodzaju części i zakresu naprawy.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     KALKULATOR KOSZTÓW
+     ============================================================ -->
+<section id="kalkulator" class="py-14 sm:py-20 bg-panel/60 border-y border-line">
+  <div class="max-w-5xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Kalkulator</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Sprawdź <span class="grad-text">orientacyjny koszt</span></h2>
+      <p class="text-white/60 mt-3">Wybierz usługę i rodzaj auta. Zobaczysz widełki cenowe samej robocizny. Dokładną kwotę podamy po obejrzeniu pojazdu.</p>
+    </div>
+
+    <div class="reveal mt-10 grid lg:grid-cols-5 gap-6">
+
+      <form id="calc-form" class="lg:col-span-3 rounded-3xl border border-line bg-ink p-6 sm:p-8 space-y-6" onsubmit="return false">
+        <div>
+          <label for="calc-service" class="label">1. Rodzaj usługi</label>
+          <select id="calc-service" class="field">
+            <option value="olej">Wymiana oleju i filtrów</option>
+            <option value="klocki">Wymiana klocków hamulcowych (oś)</option>
+            <option value="rozrzad">Wymiana rozrządu</option>
+            <option value="amort">Wymiana amortyzatorów (oś)</option>
+            <option value="diag">Diagnostyka komputerowa</option>
+            <option value="klima">Serwis klimatyzacji</option>
+            <option value="opony">Wymiana opon (komplet)</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend class="label">2. Rodzaj auta</legend>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <label class="chip"><input type="radio" name="calc-class" value="1" checked><span>Miejskie</span></label>
+            <label class="chip"><input type="radio" name="calc-class" value="1.1"><span>Kompakt</span></label>
+            <label class="chip"><input type="radio" name="calc-class" value="1.25"><span>SUV</span></label>
+            <label class="chip"><input type="radio" name="calc-class" value="1.35"><span>Van / bus</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset id="calc-rim-wrap" class="hidden">
+          <legend class="label">3. Rozmiar felg</legend>
+          <div class="grid grid-cols-3 gap-2.5">
+            <label class="chip"><input type="radio" name="calc-rim" value="1" checked><span>do 16"</span></label>
+            <label class="chip"><input type="radio" name="calc-rim" value="1.2"><span>17–18"</span></label>
+            <label class="chip"><input type="radio" name="calc-rim" value="1.45"><span>19" i więcej</span></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="lg:col-span-2 rounded-3xl border-2 border-accent/60 bg-ink p-6 sm:p-8 flex flex-col justify-between" aria-live="polite">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Szacowany koszt robocizny</p>
+          <p class="mt-3 font-display text-4xl sm:text-5xl grad-text" id="calc-result">—</p>
+          <p class="mt-2 text-sm text-white/55" id="calc-note"></p>
+        </div>
+        <div class="mt-6">
+          <button type="button" id="calc-cta" class="w-full rounded-2xl grad py-3.5 font-extrabold shadow-lg shadow-accent/25 hover:brightness-110 transition">Umów tę usługę</button>
+          <p class="mt-3 text-xs text-white/40">Kwota nie obejmuje części i materiałów. To wycena orientacyjna, nie oferta handlowa.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DLACZEGO MY
+     ============================================================ -->
+<section id="atuty" class="py-14 sm:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Dlaczego my?</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Warsztat, któremu <span class="grad-text">możesz zaufać</span></h2>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <div class="reveal card rounded-3xl border border-line bg-panel p-7">
+        <div class="w-16 h-16 rounded-2xl grad flex items-center justify-center shadow-lg shadow-accent/25">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Szybkie terminy</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Przyjmujemy auta często z dnia na dzień. Proste naprawy i wymianę opon robimy od ręki, bez wielotygodniowego czekania.</p>
+      </div>
+
+      <div class="reveal reveal-d1 card rounded-3xl border border-line bg-panel p-7">
+        <div class="w-16 h-16 rounded-2xl grad flex items-center justify-center shadow-lg shadow-accent/25">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Gwarancja na części</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Montujemy sprawdzone części i dajemy gwarancję na nie oraz na wykonaną robociznę. Jeśli coś nie gra, wracasz do nas.</p>
+      </div>
+
+      <div class="reveal reveal-d2 card rounded-3xl border border-line bg-panel p-7">
+        <div class="w-16 h-16 rounded-2xl grad flex items-center justify-center shadow-lg shadow-accent/25">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 15l6-6M9.5 9.5h.01M14.5 14.5h.01"/></svg>
+        </div>
+        <h3 class="font-display uppercase text-2xl mt-5">Uczciwa wycena przed naprawą</h3>
+        <p class="text-white/60 mt-2 text-sm sm:text-base">Najpierw diagnoza i kosztorys, potem Twoja decyzja. Żadnych dodatkowych prac bez Twojej wyraźnej zgody.</p>
+      </div>
+    </div>
+
+    <!-- Dodatkowe atuty -->
+    <div class="mt-5 grid sm:grid-cols-3 gap-4 text-sm">
+      <div class="reveal rounded-2xl border border-line bg-panel p-5 flex gap-3"><span class="text-xl">🔍</span><div><p class="font-semibold">Pokazujemy wymienione części</p><p class="text-white/55 mt-0.5">Na życzenie zwracamy stare elementy, żebyś widział, co było zużyte.</p></div></div>
+      <div class="reveal reveal-d1 rounded-2xl border border-line bg-panel p-5 flex gap-3"><span class="text-xl">📞</span><div><p class="font-semibold">Informujemy w trakcie</p><p class="text-white/55 mt-0.5">Jeśli wyjdzie coś nowego, dzwonimy przed podjęciem dodatkowych prac.</p></div></div>
+      <div class="reveal reveal-d2 rounded-2xl border border-line bg-panel p-5 flex gap-3"><span class="text-xl">🧾</span><div><p class="font-semibold">Faktura i rozliczenie</p><p class="text-white/55 mt-0.5">Wystawiamy faktury VAT, przyjmujemy płatności kartą i BLIK-iem.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CO SPRAWDZAMY – CHECKLISTA
+     ============================================================ -->
+<section id="przeglad" class="py-14 sm:py-20 bg-panel/60 border-y border-line">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Zakres przeglądu</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Co dokładnie <span class="grad-text">sprawdzamy?</span></h2>
+      <p class="text-white/60 mt-3">Pełny przegląd obejmuje ponad 25 punktów w sześciu obszarach. Poniżej skrót tego, na co zwracamy uwagę.</p>
+    </div>
+
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <div class="reveal card rounded-3xl border border-line bg-ink p-6">
+        <h3 class="font-display uppercase text-xl flex items-center gap-2"><span>🔧</span> Silnik</h3>
+        <ul class="check-list mt-4 space-y-2">
+          <li>Poziom i stan oleju</li>
+          <li>Szczelność i wycieki</li>
+          <li>Układ chłodzenia</li>
+          <li>Paski i napinacze</li>
+          <li>Odczyt błędów sterownika</li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal-d1 card rounded-3xl border border-line bg-ink p-6">
+        <h3 class="font-display uppercase text-xl flex items-center gap-2"><span>🛑</span> Hamulce</h3>
+        <ul class="check-list mt-4 space-y-2">
+          <li>Klocki i tarcze</li>
+          <li>Płyn hamulcowy</li>
+          <li>Przewody i zaciski</li>
+          <li>Hamulec ręczny</li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal-d2 card rounded-3xl border border-line bg-ink p-6">
+        <h3 class="font-display uppercase text-xl flex items-center gap-2"><span>🚗</span> Zawieszenie</h3>
+        <ul class="check-list mt-4 space-y-2">
+          <li>Amortyzatory i sprężyny</li>
+          <li>Łączniki i wahacze</li>
+          <li>Tuleje i łożyska</li>
+          <li>Układ kierowniczy</li>
+        </ul>
+      </div>
+
+      <div class="reveal card rounded-3xl border border-line bg-ink p-6">
+        <h3 class="font-display uppercase text-xl flex items-center gap-2"><span>🛞</span> Opony i koła</h3>
+        <ul class="check-list mt-4 space-y-2">
+          <li>Głębokość bieżnika</li>
+          <li>Wiek i uszkodzenia opon</li>
+          <li>Ciśnienie w ogumieniu</li>
+          <li>Wyważenie i bicie kół</li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal-d1 card rounded-3xl border border-line bg-ink p-6">
+        <h3 class="font-display uppercase text-xl flex items-center gap-2"><span>💡</span> Elektryka i światła</h3>
+        <ul class="check-list mt-4 space-y-2">
+          <li>Akumulator i alternator</li>
+          <li>Światła i kierunkowskazy</li>
+          <li>Wycieraczki</li>
+          <li>Rozrusznik</li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal-d2 card rounded-3xl border border-line bg-ink p-6">
+        <h3 class="font-display uppercase text-xl flex items-center gap-2"><span>❄️</span> Klimatyzacja i ogrzewanie</h3>
+        <ul class="check-list mt-4 space-y-2">
+          <li>Skuteczność chłodzenia</li>
+          <li>Szczelność układu</li>
+          <li>Filtr kabinowy</li>
+          <li>Nawiew i ogrzewanie</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROCES
+     ============================================================ -->
+<section id="proces" class="py-14 sm:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Jak działamy</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Cztery proste kroki</h2>
+    </div>
+
+    <ol class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <li class="reveal rounded-2xl border border-line bg-panel p-6">
+        <span class="font-display text-6xl grad-text">1</span>
+        <h3 class="font-bold mt-2">Zgłoszenie</h3>
+        <p class="text-sm text-white/60 mt-1">Dzwonisz lub wypełniasz formularz. Ustalamy termin i krótko opisujesz problem.</p>
+      </li>
+      <li class="reveal reveal-d1 rounded-2xl border border-line bg-panel p-6">
+        <span class="font-display text-6xl grad-text">2</span>
+        <h3 class="font-bold mt-2">Diagnoza</h3>
+        <p class="text-sm text-white/60 mt-1">Sprawdzamy auto i szukamy prawdziwej przyczyny usterki, a nie tylko objawów.</p>
+      </li>
+      <li class="reveal reveal-d2 rounded-2xl border border-line bg-panel p-6">
+        <span class="font-display text-6xl grad-text">3</span>
+        <h3 class="font-bold mt-2">Wycena i zgoda</h3>
+        <p class="text-sm text-white/60 mt-1">Podajemy koszt i czas naprawy. Zaczynamy dopiero po Twoim „tak”.</p>
+      </li>
+      <li class="reveal reveal-d3 rounded-2xl border border-line bg-panel p-6">
+        <span class="font-display text-6xl grad-text">4</span>
+        <h3 class="font-bold mt-2">Naprawa i odbiór</h3>
+        <p class="text-sm text-white/60 mt-1">Dzwonimy, gdy auto jest gotowe. Dostajesz fakturę i gwarancję.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================
+     WYPOSAŻENIE
+     ============================================================ -->
+<section id="sprzet" class="py-14 sm:py-20 bg-panel/60 border-y border-line">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal max-w-2xl">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Nasz warsztat</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Nowoczesny sprzęt, <span class="grad-text">doświadczeni mechanicy</span></h2>
+    </div>
+
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="reveal card rounded-3xl border border-line bg-ink p-6">
+        <div class="text-3xl">🖥️</div>
+        <h3 class="font-bold mt-3">Tester diagnostyczny</h3>
+        <p class="text-sm text-white/55 mt-1">Obsługa większości popularnych marek, odczyt i analiza danych na żywo.</p>
+      </div>
+      <div class="reveal reveal-d1 card rounded-3xl border border-line bg-ink p-6">
+        <div class="text-3xl">⚖️</div>
+        <h3 class="font-bold mt-3">Wyważarka i montażownica</h3>
+        <p class="text-sm text-white/55 mt-1">Delikatny montaż także opon niskoprofilowych i felg aluminiowych.</p>
+      </div>
+      <div class="reveal reveal-d2 card rounded-3xl border border-line bg-ink p-6">
+        <div class="text-3xl">🧊</div>
+        <h3 class="font-bold mt-3">Stacja klimatyzacji</h3>
+        <p class="text-sm text-white/55 mt-1">Automatyczne napełnianie, odzysk czynnika i test szczelności układu.</p>
+      </div>
+      <div class="reveal reveal-d3 card rounded-3xl border border-line bg-ink p-6">
+        <div class="text-3xl">🏗️</div>
+        <h3 class="font-bold mt-3">Podnośniki i stanowiska</h3>
+        <p class="text-sm text-white/55 mt-1">Kilka stanowisk pracy, dzięki którym skracamy czas oczekiwania.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OPINIE
+     ============================================================ -->
+<section id="opinie" class="py-14 sm:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div class="max-w-2xl">
+        <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Opinie</p>
+        <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Co mówią <span class="grad-text">kierowcy</span></h2>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 rounded-2xl border border-line bg-panel px-4 py-3">
+          <span class="font-display text-3xl grad-text">4,9</span>
+          <span><span class="block text-amber tracking-wider text-sm">★★★★★</span><span class="block text-xs text-white/50">średnia ocen</span></span>
+        </div>
+        <div class="hidden md:flex gap-2">
+          <button id="rev-prev" class="w-11 h-11 rounded-full border border-line bg-panel hover:border-accent transition" aria-label="Poprzednie opinie">←</button>
+          <button id="rev-next" class="w-11 h-11 rounded-full border border-line bg-panel hover:border-accent transition" aria-label="Następne opinie">→</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="reviews" class="snap mt-10 flex gap-5 overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 pb-3">
+
+      <figure class="card shrink-0 w-[85%] sm:w-[55%] lg:w-[32%] rounded-3xl border border-line bg-panel p-6 flex flex-col">
+        <div class="text-amber tracking-wider" aria-label="5 na 5 gwiazdek">★★★★★</div>
+        <blockquote class="mt-3 text-white/85 flex-1">„Auto nie chciało odpalić rano. Diagnoza w godzinę, naprawa tego samego dnia i dokładnie za tyle, ile wycenili na początku. Polecam!”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3"><span class="w-11 h-11 rounded-full grad flex items-center justify-center font-bold">M</span><span><span class="block font-semibold text-sm">Marek K.</span><span class="block text-xs text-white/50">Słubice · diagnostyka</span></span></figcaption>
+      </figure>
+
+      <figure class="card shrink-0 w-[85%] sm:w-[55%] lg:w-[32%] rounded-3xl border border-line bg-panel p-6 flex flex-col">
+        <div class="text-amber tracking-wider" aria-label="5 na 5 gwiazdek">★★★★★</div>
+        <blockquote class="mt-3 text-white/85 flex-1">„Wymiana opon na zimowe zajęła pół godziny, bez kolejki, bo wcześniej zadzwoniłam. Przy okazji sprawdzili mi klimatyzację.”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3"><span class="w-11 h-11 rounded-full grad flex items-center justify-center font-bold">A</span><span><span class="block font-semibold text-sm">Agnieszka W.</span><span class="block text-xs text-white/50">Cybinka · wulkanizacja</span></span></figcaption>
+      </figure>
+
+      <figure class="card shrink-0 w-[85%] sm:w-[55%] lg:w-[32%] rounded-3xl border border-line bg-panel p-6 flex flex-col">
+        <div class="text-amber tracking-wider" aria-label="5 na 5 gwiazdek">★★★★★</div>
+        <blockquote class="mt-3 text-white/85 flex-1">„W końcu warsztat, który tłumaczy, co jest zepsute, i nie wciska zbędnych napraw. Rozrząd i hamulce, wszystko z gwarancją.”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3"><span class="w-11 h-11 rounded-full grad flex items-center justify-center font-bold">T</span><span><span class="block font-semibold text-sm">Tomasz R.</span><span class="block text-xs text-white/50">Rzepin · mechanika</span></span></figcaption>
+      </figure>
+
+      <figure class="card shrink-0 w-[85%] sm:w-[55%] lg:w-[32%] rounded-3xl border border-line bg-panel p-6 flex flex-col">
+        <div class="text-amber tracking-wider" aria-label="5 na 5 gwiazdek">★★★★★</div>
+        <blockquote class="mt-3 text-white/85 flex-1">„Przed zakupem używanego auta zrobili mi dokładną kontrolę. Dzięki raportowi wynegocjowałem niższą cenę. Warto!”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3"><span class="w-11 h-11 rounded-full grad flex items-center justify-center font-bold">P</span><span><span class="block font-semibold text-sm">Piotr S.</span><span class="block text-xs text-white/50">Frankfurt (Oder) · kontrola auta</span></span></figcaption>
+      </figure>
+
+      <figure class="card shrink-0 w-[85%] sm:w-[55%] lg:w-[32%] rounded-3xl border border-line bg-panel p-6 flex flex-col">
+        <div class="text-amber tracking-wider" aria-label="5 na 5 gwiazdek">★★★★★</div>
+        <blockquote class="mt-3 text-white/85 flex-1">„Klimatyzacja przestała chłodzić tuż przed urlopem. Naprawili w dwa dni, a cena była niższa, niż się spodziewałam.”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3"><span class="w-11 h-11 rounded-full grad flex items-center justify-center font-bold">K</span><span><span class="block font-semibold text-sm">Katarzyna L.</span><span class="block text-xs text-white/50">Słubice · klimatyzacja</span></span></figcaption>
+      </figure>
+
+      <figure class="card shrink-0 w-[85%] sm:w-[55%] lg:w-[32%] rounded-3xl border border-line bg-panel p-6 flex flex-col">
+        <div class="text-amber tracking-wider" aria-label="5 na 5 gwiazdek">★★★★★</div>
+        <blockquote class="mt-3 text-white/85 flex-1">„Szybko, konkretnie, bez owijania w bawełnę. Mechanik pokazał mi zużyte klocki i wyjaśnił, dlaczego trzeba je wymienić.”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3"><span class="w-11 h-11 rounded-full grad flex items-center justify-center font-bold">J</span><span><span class="block font-semibold text-sm">Jacek D.</span><span class="block text-xs text-white/50">Kostrzyn · hamulce</span></span></figcaption>
+      </figure>
+    </div>
+
+    <div class="mt-4 h-1 rounded-full bg-line overflow-hidden" aria-hidden="true">
+      <div id="rev-bar" class="h-full grad rounded-full" style="width:20%"></div>
+    </div>
+    <p class="mt-4 text-xs text-white/35">Przykładowe opinie. Zastąp je prawdziwymi wypowiedziami klientów.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section id="faq" class="py-14 sm:py-20 bg-panel/60 border-y border-line">
+  <div class="max-w-3xl mx-auto px-4">
+
+    <div class="reveal">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">FAQ</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Najczęstsze pytania</h2>
+    </div>
+
+    <div class="reveal mt-6 relative">
+      <label for="faq-search" class="sr-only">Szukaj w pytaniach</label>
+      <input id="faq-search" type="search" placeholder="Szukaj w pytaniach…" class="field !pl-11">
+      <svg class="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-white/40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </div>
+
+    <div id="faq-list" class="mt-5 space-y-3">
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Czy muszę się wcześniej umawiać?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Przy większych naprawach i w sezonie wymiany opon polecamy rezerwację telefoniczną. Dzięki temu unikniesz kolejki. W pilnych sprawach zadzwoń, postaramy się pomóc od ręki.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Czy dostanę wycenę przed rozpoczęciem naprawy?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Tak. Zawsze najpierw diagnoza i kosztorys. Prace dodatkowe wykonujemy wyłącznie po Twojej akceptacji.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Mogę przywieźć własne części?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Oczywiście, ale gwarancja obejmuje wtedy tylko robociznę. Na części dostarczone przez nas dajemy pełną gwarancję.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Jak długo trwa wymiana opon?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Zwykle około 30–45 minut dla kompletu czterech kół, o ile wcześniej umówisz wizytę.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Czym można zapłacić?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Gotówką, kartą i BLIK-iem. Na życzenie wystawiamy fakturę VAT.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Ile trwa diagnostyka komputerowa?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Podstawowy odczyt błędów zajmuje zwykle około 30 minut. Dokładniejsza analiza usterki może potrwać dłużej, ale zawsze poinformujemy Cię o czasie.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Czy przechowujecie opony sezonowe?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Tak, oferujemy przechowywanie kompletów kół na sezon. Zapytaj o aktualną dostępność miejsc i cenę.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Jak często serwisować klimatyzację?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Zazwyczaj zaleca się kontrolę raz w roku, najlepiej wiosną. Regularne odgrzybianie i wymiana filtra kabinowego poprawiają komfort i jakość powietrza w aucie.</p>
+      </details>
+
+      <details class="faq-item rounded-2xl border border-line bg-ink p-5 transition-colors">
+        <summary class="flex items-center justify-between gap-4 font-semibold">Co, jeśli po naprawie problem wróci?<span class="chev transition-transform text-accent">⌄</span></summary>
+        <p class="mt-3 text-white/65 text-sm sm:text-base">Zgłoś się do nas. W ramach gwarancji sprawdzimy auto i poprawimy usterkę związaną z wykonaną przez nas naprawą.</p>
+      </details>
+    </div>
+    <p id="faq-empty" class="hidden mt-6 text-center text-white/50">Brak wyników. Zadzwoń lub napisz, chętnie odpowiemy na pytanie.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     KONTAKT
+     ============================================================ -->
+<section id="kontakt" class="py-14 sm:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="reveal text-center max-w-2xl mx-auto">
+      <p class="text-accent font-bold uppercase tracking-[.2em] text-xs sm:text-sm">Kontakt</p>
+      <h2 class="font-display uppercase text-4xl sm:text-5xl mt-2">Umów <span class="grad-text">wizytę</span></h2>
+      <p class="text-white/60 mt-3">Opisz usterkę, a oddzwonimy z wstępną wyceną i propozycją terminu.</p>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-5 gap-6">
+
+      <form id="contact-form" class="reveal lg:col-span-3 rounded-3xl border border-line bg-panel p-6 sm:p-8 space-y-5" novalidate>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="name" class="label">Imię</label>
+            <input id="name" name="name" type="text" required autocomplete="given-name" placeholder="Np. Jan" class="field">
+          </div>
+          <div>
+            <label for="phone" class="label">Telefon</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="Np. 000 000 000" class="field">
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="service" class="label">Usługa</label>
+            <select id="service" name="service" class="field">
+              <option>Mechanika ogólna</option>
+              <option>Diagnostyka komputerowa</option>
+              <option>Serwis klimatyzacji</option>
+              <option>Wulkanizacja i wymiana opon</option>
+              <option>Pakiet: Przegląd zimowy</option>
+              <option>Pakiet: Kontrola używanego auta</option>
+              <option>Pakiet: Przegląd przed wyjazdem</option>
+              <option>Nie wiem – proszę o diagnozę</option>
+            </select>
+          </div>
+          <div>
+            <label for="car" class="label">Marka i model auta <span class="text-white/40">(opcjonalnie)</span></label>
+            <input id="car" name="car" type="text" placeholder="Np. VW Golf VII 1.6 TDI, 2015" class="field">
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="date" class="label">Preferowany dzień <span class="text-white/40">(opcjonalnie)</span></label>
+            <input id="date" name="date" type="date" class="field [color-scheme:dark]">
+          </div>
+          <div>
+            <label for="slot" class="label">Pora dnia <span class="text-white/40">(opcjonalnie)</span></label>
+            <select id="slot" name="slot" class="field">
+              <option value="">Bez znaczenia</option>
+              <option>Rano (8:00–11:00)</option>
+              <option>Południe (11:00–14:00)</option>
+              <option>Popołudnie (14:00–17:00)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="issue" class="label">Opis usterki</label>
+          <textarea id="issue" name="issue" rows="4" required placeholder="Co się dzieje? Kiedy się pojawia?" class="field"></textarea>
+          <p class="mt-1.5 text-xs text-white/40"><span id="issue-count">0</span>/600 znaków</p>
+        </div>
+
+        <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+        <label class="flex items-start gap-3 text-sm text-white/65">
+          <input id="consent" type="checkbox" class="mt-1 w-5 h-5 accent-[#ff5a1f] shrink-0">
+          <span>Zgadzam się na kontakt w sprawie mojego zgłoszenia i przetwarzanie danych (imię, telefon) wyłącznie w tym celu.</span>
+        </label>
+
+        <p id="form-msg" class="hidden text-sm rounded-xl px-4 py-3" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="w-full rounded-2xl grad py-4 font-extrabold text-lg shadow-xl shadow-accent/25 hover:brightness-110 active:scale-[.99] transition">Wyślij</button>
+      </form>
+
+      <div class="reveal lg:col-span-2 space-y-5">
+
+        <div class="rounded-3xl border border-line bg-panel p-6">
+          <h3 class="font-display uppercase text-xl mb-4">Dane kontaktowe</h3>
+          <ul class="space-y-3 text-sm sm:text-base text-white/75">
+            <li class="flex gap-3"><span>📍</span><span>ul. Przykładowa 12<br>69-100 Słubice</span></li>
+            <li class="flex gap-3"><span>📞</span><a class="hover:text-accent font-semibold" href="tel:+48000000000">+48 000 000 000</a></li>
+            <li class="flex gap-3"><span>💬</span><a class="hover:text-accent" href="sms:+48000000000">Napisz SMS-a</a></li>
+            <li class="flex gap-3"><span>✉️</span><a class="hover:text-accent break-all" href="mailto:kontakt@auto-serwis-slubice.pl">kontakt@auto-serwis-slubice.pl</a></li>
+          </ul>
+          <button type="button" id="copy-phone" class="mt-5 w-full rounded-xl border border-line py-3 text-sm font-semibold hover:border-accent transition">Skopiuj numer telefonu</button>
+        </div>
+
+        <div class="rounded-3xl border border-line bg-panel p-6">
+          <h3 class="font-display uppercase text-xl mb-4">Godziny otwarcia</h3>
+          <ul id="hours" class="text-sm sm:text-base text-white/75 space-y-1.5">
+            <li data-days="1,2,3,4,5" class="flex justify-between rounded-lg px-3 py-2"><span>Poniedziałek – Piątek</span><span class="font-semibold">8:00 – 17:00</span></li>
+            <li data-days="6" class="flex justify-between rounded-lg px-3 py-2"><span>Sobota</span><span class="font-semibold">9:00 – 13:00</span></li>
+            <li data-days="0" class="flex justify-between rounded-lg px-3 py-2"><span>Niedziela</span><span class="font-semibold text-accent">Zamknięte</span></li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl border border-line bg-panel p-6">
+          <h3 class="font-display uppercase text-xl mb-3">Jak dojechać?</h3>
+          <p class="text-sm text-white/65">Warsztat znajdziesz w Słubicach, blisko centrum. Parking dla klientów przy budynku.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mapa ładowana po kliknięciu (prywatność) -->
+    <div class="reveal mt-6 overflow-hidden rounded-3xl border border-line bg-panel">
+      <div id="map-box" class="relative h-72 sm:h-96 flex items-center justify-center text-center p-6 bg-[radial-gradient(circle_at_center,rgba(255,90,31,.12),transparent_70%)]">
+        <div>
+          <p class="text-4xl">🗺️</p>
+          <p class="mt-3 font-semibold">Mapa dojazdu</p>
+          <p class="text-sm text-white/55 mt-1 max-w-sm">Mapa ładuje się z serwisu OpenStreetMap dopiero po kliknięciu.</p>
+          <button type="button" id="map-load" class="mt-5 rounded-xl grad px-6 py-3 font-bold hover:brightness-110 transition">Załaduj mapę</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     STOPKA
+     ============================================================ -->
+<footer class="bg-panel border-t border-line">
+  <div class="hazard h-1.5"></div>
+
+  <div class="max-w-6xl mx-auto px-4 py-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+    <div class="lg:col-span-1">
+      <p class="font-display uppercase text-xl">Auto-Serwis <span class="grad-text">Słubice</span></p>
+      <p class="text-sm text-white/55 mt-3 max-w-xs">Lokalny warsztat samochodowy i wulkanizacja. Uczciwie, szybko i z gwarancją.</p>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-lg mb-3">Nawigacja</h3>
+      <ul class="space-y-2 text-sm text-white/65">
+        <li><a class="hover:text-accent" href="#uslugi">Usługi</a></li>
+        <li><a class="hover:text-accent" href="#pakiety">Pakiety przeglądów</a></li>
+        <li><a class="hover:text-accent" href="#cennik">Cennik</a></li>
+        <li><a class="hover:text-accent" href="#kalkulator">Kalkulator kosztów</a></li>
+        <li><a class="hover:text-accent" href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-lg mb-3">Kontakt</h3>
+      <ul class="space-y-2 text-sm text-white/65">
+        <li>ul. Przykładowa 12, 69-100 Słubice</li>
+        <li><a class="hover:text-accent" href="tel:+48000000000">+48 000 000 000</a></li>
+        <li><a class="hover:text-accent break-all" href="mailto:kontakt@auto-serwis-slubice.pl">kontakt@auto-serwis-slubice.pl</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-display uppercase text-lg mb-3">Godziny otwarcia</h3>
+      <ul class="space-y-2 text-sm text-white/65">
+        <li class="flex justify-between gap-4"><span>Pon – Pt</span><span class="text-white">8:00 – 17:00</span></li>
+        <li class="flex justify-between gap-4"><span>Sobota</span><span class="text-white">9:00 – 13:00</span></li>
+        <li class="flex justify-between gap-4"><span>Niedziela</span><span class="text-accent">Zamknięte</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-line py-5 text-center text-xs text-white/35 px-4">
+    © <span id="year"></span> Auto-Serwis Słubice. Wszelkie prawa zastrzeżone. Ceny i opisy mają charakter informacyjny.
+  </div>
+</footer>
+
+<!-- ============================================================
+     ELEMENTY STAŁE
+     ============================================================ -->
+<div class="mobile-bar md:hidden fixed bottom-0 inset-x-0 z-50 bg-ink/95 backdrop-blur border-t border-line px-3 pt-2 pb-safe">
+  <div class="grid grid-cols-2 gap-2">
+    <a href="tel:+48000000000" class="flex items-center justify-center gap-2 rounded-xl grad py-3.5 font-bold">📞 Zadzwoń</a>
+    <a href="#kontakt" class="flex items-center justify-center rounded-xl border border-white/20 bg-white/5 py-3.5 font-bold">Umów wizytę</a>
+  </div>
+</div>
+
+<button id="to-top" aria-label="Wróć na górę" class="fixed right-4 bottom-24 md:bottom-6 z-40 w-11 h-11 rounded-full border border-line bg-panel/95 backdrop-blur opacity-0 pointer-events-none transition flex items-center justify-center hover:border-accent">↑</button>
+
+<div id="toast" class="hidden" role="status" aria-live="polite"></div>
+
+<!-- ============================================================
+     SKRYPT
+     ============================================================ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ----------------------------------------------------------
+     KONFIGURACJA
+     ---------------------------------------------------------- */
+  var CONFIG = {
+    // Wklej adres endpointu formularza (np. Formspree: https://formspree.io/f/XXXX).
+    // Gdy pole jest puste, formularz otworzy gotowego e-maila.
+    formEndpoint: '',
+    mailTo: 'kontakt@auto-serwis-slubice.pl',
+    phoneDisplay: '+48 000 000 000',
+    phoneRaw: '+48000000000',
+    mapBBox: '14.5400%2C52.3450%2C14.5800%2C52.3650',
+    mapMarker: '52.3547%2C14.5603',
+    schedule: {            // dzień tygodnia (0 = niedziela) -> [otwarcie, zamknięcie]
+      0: null,
+      1: [8, 17], 2: [8, 17], 3: [8, 17], 4: [8, 17], 5: [8, 17],
+      6: [9, 13]
+    }
+  };
+
+  /* ----------------------------------------------------------
+     NARZĘDZIA
+     ---------------------------------------------------------- */
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+  function on(el, ev, fn, opts) { if (el) el.addEventListener(ev, fn, opts); }
+  function scrollToId(id) {
+    var t = $(id);
+    if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ----------------------------------------------------------
+     TOAST
+     ---------------------------------------------------------- */
+  var toastTimer;
+  function toast(text) {
+    var t = $('#toast');
+    t.innerHTML = '<div class="animate-toastIn rounded-xl border border-line bg-panel2 px-5 py-3 text-sm font-semibold shadow-2xl">' + text + '</div>';
+    t.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.add('hidden'); }, 3200);
+  }
+
+  /* ----------------------------------------------------------
+     BANER
+     ---------------------------------------------------------- */
+  on($('#promo-close'), 'click', function () { $('#promo').remove(); });
+
+  /* ----------------------------------------------------------
+     NAGŁÓWEK, PASEK POSTĘPU, PRZYCISK "DO GÓRY"
+     ---------------------------------------------------------- */
+  var header = $('#header');
+  var progress = $('#progress');
+  var toTop = $('#to-top');
+
+  function onScroll() {
+    var y = window.scrollY;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+
+    var solid = y > 10;
+    header.classList.toggle('bg-ink/90', solid);
+    header.classList.toggle('backdrop-blur', solid);
+    header.classList.toggle('border-line', solid);
+    header.classList.toggle('border-transparent', !solid);
+
+    toTop.classList.toggle('opacity-0', y < 600);
+    toTop.classList.toggle('pointer-events-none', y < 600);
+  }
+  on(window, 'scroll', onScroll, { passive: true });
+  onScroll();
+  on(toTop, 'click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* ----------------------------------------------------------
+     MENU MOBILNE
+     ---------------------------------------------------------- */
+  var menuBtn = $('#menu-btn');
+  var menu = $('#mobile-menu');
+
+  function setMenu(open) {
+    menu.style.maxHeight = open ? menu.scrollHeight + 'px' : '0px';
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
+    $('#b1').style.transform = open ? 'translateY(5px) rotate(45deg)' : '';
+    $('#b3').style.transform = open ? 'translateY(-5px) rotate(-45deg)' : '';
+    $('#b2').style.opacity = open ? '0' : '1';
+    header.classList.toggle('bg-ink', open);
+  }
+
+  on(menuBtn, 'click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  $$('.m-link').forEach(function (a) { on(a, 'click', function () { setMenu(false); }); });
+  on(window, 'resize', function () { if (window.innerWidth >= 1024) setMenu(false); });
+  on(document, 'keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* ----------------------------------------------------------
+     PŁYNNE PRZEWIJANIE
+     ---------------------------------------------------------- */
+  $$('a[href^="#"]').forEach(function (a) {
+    on(a, 'click', function (e) {
+      var id = a.getAttribute('href');
+      if (id.length < 2 || !$(id)) return;
+      e.preventDefault();
+      scrollToId(id);
+      history.pushState(null, '', id);
+    });
+  });
+
+  /* ----------------------------------------------------------
+     AKTYWNA SEKCJA W MENU
+     ---------------------------------------------------------- */
+  var navLinks = $$('.nav-link');
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(function (l) {
+          l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['uslugi', 'pakiety', 'cennik', 'kalkulator', 'proces', 'opinie', 'faq', 'kontakt'].forEach(function (id) {
+      var s = document.getElementById(id);
+      if (s) spy.observe(s);
+    });
+  }
+
+  /* ----------------------------------------------------------
+     POJAWIANIE SIĘ ELEMENTÓW + LICZNIKI
+     ---------------------------------------------------------- */
+  function animateCount(el) {
+    var target = +el.dataset.count;
+    var duration = 1400;
+    var start = performance.now();
+    (function tick(now) {
+      var p = Math.min((now - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('pl-PL');
+      if (p < 1) requestAnimationFrame(tick);
+    })(start);
+  }
+
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var revealObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        $$('[data-count]', en.target).forEach(animateCount);
+        revealObs.unobserve(en.target);
+      });
+    }, { threshold: 0.12 });
+    $$('.reveal').forEach(function (el) { revealObs.observe(el); });
+  } else {
+    $$('.reveal').forEach(function (el) { el.classList.add('in'); });
+    $$('[data-count]').forEach(function (el) { el.textContent = (+el.dataset.count).toLocaleString('pl-PL'); });
+  }
+
+  /* ----------------------------------------------------------
+     STATUS OTWARCIA (czas Europe/Warsaw)
+     ---------------------------------------------------------- */
+  var dayNames = ['niedzielę', 'poniedziałek', 'wtorek', 'środę', 'czwartek', 'piątek', 'sobotę'];
+
+  function warsawNow() {
+    var parts = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Europe/Warsaw', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+    }).formatToParts(new Date());
+    var o = {};
+    parts.forEach(function (p) { o[p.type] = p.value; });
+    var map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    return { day: map[o.weekday], mins: (+o.hour % 24) * 60 + (+o.minute) };
+  }
+
+  function updateStatus() {
+    var now = warsawNow();
+    var today = CONFIG.schedule[now.day];
+    var open = today && now.mins >= today[0] * 60 && now.mins < today[1] * 60;
+    var dot = $('#status-dot');
+    var txt = $('#status-text');
+
+    dot.className = 'w-2.5 h-2.5 rounded-full ' + (open ? 'bg-green-500 animate-pulse' : 'bg-red-500');
+
+    if (open) {
+      txt.textContent = 'Otwarte teraz · do ' + today[1] + ':00';
+    } else {
+      var addDays = 0;
+      var nextHours = null;
+      var nextDay = now.day;
+      if (today && now.mins < today[0] * 60) {
+        nextHours = today;
+      } else {
+        for (var i = 1; i <= 7; i++) {
+          var d = (now.day + i) % 7;
+          if (CONFIG.schedule[d]) { nextHours = CONFIG.schedule[d]; addDays = i; nextDay = d; break; }
+        }
+      }
+      var when = addDays === 0 ? 'dziś' : (addDays === 1 ? 'jutro' : 'w ' + dayNames[nextDay]);
+      txt.textContent = 'Zamknięte · otwieramy ' + when + ' o ' + nextHours[0] + ':00';
+    }
+
+    $$('#hours li').forEach(function (li) {
+      var isToday = li.dataset.days.split(',').indexOf(String(now.day)) > -1;
+      li.classList.toggle('bg-accent/15', isToday);
+      li.classList.toggle('text-white', isToday);
+    });
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000);
+
+  /* ----------------------------------------------------------
+     CENNIK: zakładki + wyszukiwarka
+     ---------------------------------------------------------- */
+  var activeCat = 'all';
+  var priceRows = $$('#price-body tr');
+
+  function filterPrices() {
+    var q = $('#price-search').value.trim().toLowerCase();
+    var visible = 0;
+    priceRows.forEach(function (tr) {
+      var catOk = activeCat === 'all' || tr.dataset.cat === activeCat;
+      var textOk = !q || tr.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      tr.classList.toggle('hidden', !show);
+      if (show) visible++;
+    });
+    $('#price-empty').classList.toggle('hidden', visible > 0);
+  }
+
+  $$('.tab').forEach(function (tab) {
+    on(tab, 'click', function () {
+      $$('.tab').forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+      activeCat = tab.dataset.cat;
+      filterPrices();
+    });
+  });
+  on($('#price-search'), 'input', filterPrices);
+
+  /* ----------------------------------------------------------
+     KALKULATOR KOSZTÓW
+     ---------------------------------------------------------- */
+  var calcServices = {
+    olej:    { label: 'Wymiana oleju i filtrów',               min: 60,  max: 120,  note: 'Robocizna. Olej i filtry liczymy osobno.' },
+    klocki:  { label: 'Wymiana klocków hamulcowych (oś)',      min: 120, max: 220,  note: 'Robocizna za jedną oś, bez części.' },
+    rozrzad: { label: 'Wymiana rozrządu',                      min: 600, max: 1400, note: 'Zakres zależy od silnika i dostępu do rozrządu.' },
+    amort:   { label: 'Wymiana amortyzatorów (oś)',            min: 200, max: 400,  note: 'Robocizna za jedną oś. Zalecamy też kontrolę geometrii.' },
+    diag:    { label: 'Diagnostyka komputerowa',               min: 100, max: 180,  note: 'Odczyt błędów i wstępna analiza. Dłuższa diagnostyka wyceniana osobno.' },
+    klima:   { label: 'Serwis klimatyzacji',                   min: 200, max: 350,  note: 'Napełnienie i odgrzybianie. Naprawy wyceniamy po teście szczelności.' },
+    opony:   { label: 'Wymiana opon (komplet)',                min: 100, max: 200,  note: 'Wymiana na 4 kołach z wyważeniem w górnej części widełek.' }
+  };
+
+  function roundTo10(n) { return Math.round(n / 10) * 10; }
+
+  function updateCalc() {
+    var key = $('#calc-service').value;
+    var s = calcServices[key];
+    var carMult = parseFloat(($('input[name="calc-class"]:checked') || {}).value || 1);
+    var rimWrap = $('#calc-rim-wrap');
+    var isTyres = key === 'opony';
+    rimWrap.classList.toggle('hidden', !isTyres);
+    var rimMult = isTyres ? parseFloat(($('input[name="calc-rim"]:checked') || {}).value || 1) : 1;
+
+    var min = roundTo10(s.min * carMult * rimMult);
+    var max = roundTo10(s.max * carMult * rimMult);
+
+    $('#calc-result').textContent = min + ' – ' + max + ' zł';
+    $('#calc-note').textContent = s.note;
+  }
+
+  on($('#calc-service'), 'change', updateCalc);
+  $$('input[name="calc-class"], input[name="calc-rim"]').forEach(function (r) { on(r, 'change', updateCalc); });
+  updateCalc();
+
+  /* ----------------------------------------------------------
+     PRZYCISKI „UMÓW TĘ USŁUGĘ” (wypełniają formularz)
+     ---------------------------------------------------------- */
+  function prefillService(value, extra) {
+    var select = $('#service');
+    var found = false;
+    $$('option', select).forEach(function (o) {
+      if (o.textContent === value) { select.value = o.textContent; found = true; }
+    });
+    if (!found) select.value = 'Nie wiem – proszę o diagnozę';
+    if (extra) {
+      var issue = $('#issue');
+      if (!issue.value.trim()) { issue.value = extra; $('#issue-count').textContent = issue.value.length; }
+    }
+    scrollToId('#kontakt');
+    setTimeout(function () { $('#name').focus({ preventScroll: true }); }, 700);
+  }
+
+  $$('.prefill').forEach(function (b) {
+    on(b, 'click', function () { prefillService(b.dataset.prefill); });
+  });
+
+  on($('#calc-cta'), 'click', function () {
+    var key = $('#calc-service').value;
+    var s = calcServices[key];
+    var map = {
+      olej: 'Mechanika ogólna', klocki: 'Mechanika ogólna', rozrzad: 'Mechanika ogólna', amort: 'Mechanika ogólna',
+      diag: 'Diagnostyka komputerowa', klima: 'Serwis klimatyzacji', opony: 'Wulkanizacja i wymiana opon'
+    };
+    prefillService(map[key], 'Interesuje mnie: ' + s.label + '. Wycena orientacyjna z kalkulatora: ' + $('#calc-result').textContent + '.');
+  });
+
+  /* ----------------------------------------------------------
+     KARUZELA OPINII
+     ---------------------------------------------------------- */
+  var reviews = $('#reviews');
+  var revBar = $('#rev-bar');
+
+  function updateRevBar() {
+    var max = reviews.scrollWidth - reviews.clientWidth;
+    var ratio = max > 0 ? reviews.scrollLeft / max : 0;
+    var barWidth = Math.max(100 * (reviews.clientWidth / reviews.scrollWidth), 12);
+    revBar.style.width = barWidth + '%';
+    revBar.style.marginLeft = (ratio * (100 - barWidth)) + '%';
+  }
+  on(reviews, 'scroll', updateRevBar, { passive: true });
+  on(window, 'resize', updateRevBar);
+  updateRevBar();
+
+  function scrollReviews(dir) {
+    reviews.scrollBy({ left: dir * reviews.clientWidth * 0.8, behavior: 'smooth' });
+  }
+  on($('#rev-prev'), 'click', function () { scrollReviews(-1); });
+  on($('#rev-next'), 'click', function () { scrollReviews(1); });
+
+  /* ----------------------------------------------------------
+     FAQ: wyszukiwarka
+     ---------------------------------------------------------- */
+  on($('#faq-search'), 'input', function (e) {
+    var q = e.target.value.trim().toLowerCase();
+    var visible = 0;
+    $$('.faq-item').forEach(function (item) {
+      var match = !q || item.textContent.toLowerCase().indexOf(q) > -1;
+      item.classList.toggle('hidden', !match);
+      if (match) visible++;
+    });
+    $('#faq-empty').classList.toggle('hidden', visible > 0);
+  });
+
+  /* ----------------------------------------------------------
+     MAPA (ładowana po kliknięciu)
+     ---------------------------------------------------------- */
+  on($('#map-load'), 'click', function () {
+    var box = $('#map-box');
+    var iframe = document.createElement('iframe');
+    iframe.title = 'Mapa – Słubice';
+    iframe.className = 'w-full h-72 sm:h-96 [filter:invert(.92)_hue-rotate(180deg)_saturate(.7)]';
+    iframe.loading = 'lazy';
+    iframe.src = 'https://www.openstreetmap.org/export/embed.html?bbox=' + CONFIG.mapBBox + '&layer=mapnik&marker=' + CONFIG.mapMarker;
+    box.replaceWith(iframe);
+  });
+
+  /* ----------------------------------------------------------
+     KOPIOWANIE NUMERU
+     ---------------------------------------------------------- */
+  on($('#copy-phone'), 'click', function () {
+    var text = CONFIG.phoneDisplay;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(
+        function () { toast('Numer skopiowany ✔'); },
+        function () { toast('Numer: ' + text); }
+      );
+    } else {
+      toast('Numer: ' + text);
+    }
+  });
+
+  /* ----------------------------------------------------------
+     WYSYŁANIE ZGŁOSZEŃ
+     ---------------------------------------------------------- */
+  function sendLead(data, subject) {
+    if (CONFIG.formEndpoint) {
+      return fetch(CONFIG.formEndpoint, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (r) { if (!r.ok) throw new Error('send'); return 'sent'; });
+    }
+    var lines = Object.keys(data).filter(function (k) { return data[k]; }).map(function (k) { return k + ': ' + data[k]; });
+    window.location.href = 'mailto:' + CONFIG.mailTo + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    return Promise.resolve('mailto');
+  }
+
+  function validPhone(v) { return v.replace(/\D/g, '').length >= 9; }
+
+  /* --- Szybkie oddzwonienie --- */
+  on($('#callback-form'), 'submit', function (e) {
+    e.preventDefault();
+    var input = $('#cb-phone');
+    var msg = $('#cb-msg');
+    var v = input.value.trim();
+    msg.classList.remove('hidden');
+    if (!validPhone(v)) {
+      input.classList.add('invalid');
+      msg.className = 'mt-2 text-xs text-red-300';
+      msg.textContent = 'Podaj poprawny numer telefonu (min. 9 cyfr).';
+      return;
+    }
+    input.classList.remove('invalid');
+    sendLead({ telefon: v, zrodlo: 'Szybkie oddzwonienie' }, 'Prośba o oddzwonienie').then(function (mode) {
+      msg.className = 'mt-2 text-xs text-green-300';
+      msg.textContent = mode === 'sent' ? 'Dziękujemy! Oddzwonimy najszybciej, jak to możliwe.' : 'Otwieramy pocztę z gotową prośbą o oddzwonienie.';
+      $('#callback-form').reset();
+    }).catch(function () {
+      msg.className = 'mt-2 text-xs text-red-300';
+      msg.textContent = 'Nie udało się wysłać. Zadzwoń: ' + CONFIG.phoneDisplay;
+    });
+  });
+
+  /* --- Formularz główny --- */
+  var form = $('#contact-form');
+  var formMsg = $('#form-msg');
+  var issueField = $('#issue');
+
+  var today = new Date();
+  today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  $('#date').min = today.toISOString().slice(0, 10);
+
+  on(issueField, 'input', function () {
+    if (issueField.value.length > 600) issueField.value = issueField.value.slice(0, 600);
+    $('#issue-count').textContent = issueField.value.length;
+  });
+
+  function showFormMsg(text, ok) {
+    formMsg.classList.remove('hidden');
+    formMsg.className = 'text-sm rounded-xl px-4 py-3 ' + (ok
+      ? 'bg-green-500/15 text-green-300 border border-green-500/30'
+      : 'bg-red-500/15 text-red-300 border border-red-500/30');
+    formMsg.textContent = text;
+  }
+
+  ['name', 'phone', 'issue'].forEach(function (id) {
+    on($('#' + id), 'input', function () { this.classList.remove('invalid'); });
+  });
+
+  on(form, 'submit', function (e) {
+    e.preventDefault();
+    if (form.website.value) return; // honeypot
+
+    var data = {
+      imie: form.name.value.trim(),
+      telefon: form.phone.value.trim(),
+      usluga: form.service.value,
+      auto: form.car.value.trim(),
+      dzien: form.date.value,
+      pora: form.slot.value,
+      opis: form.issue.value.trim()
+    };
+
+    var bad = false;
+    if (!data.imie) { $('#name').classList.add('invalid'); bad = true; }
+    if (!validPhone(data.telefon)) { $('#phone').classList.add('invalid'); bad = true; }
+    if (!data.opis) { $('#issue').classList.add('invalid'); bad = true; }
+
+    if (bad) return showFormMsg('Uzupełnij imię, poprawny telefon (min. 9 cyfr) i opis usterki.', false);
+    if (!$('#consent').checked) return showFormMsg('Zaznacz zgodę na kontakt, abyśmy mogli oddzwonić.', false);
+
+    var btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    btn.textContent = 'Wysyłanie…';
+
+    sendLead(data, 'Zgłoszenie ze strony – ' + data.usluga).then(function (mode) {
+      showFormMsg(mode === 'sent'
+        ? 'Dziękujemy, ' + data.imie + '! Oddzwonimy najszybciej, jak to możliwe.'
+        : 'Otwieramy Twoją pocztę z gotowym zgłoszeniem. Wolisz szybciej? Zadzwoń: ' + CONFIG.phoneDisplay, true);
+      form.reset();
+      $('#issue-count').textContent = '0';
+    }).catch(function () {
+      showFormMsg('Nie udało się wysłać zgłoszenia. Zadzwoń: ' + CONFIG.phoneDisplay, false);
+    }).finally(function () {
+      btn.disabled = false;
+      btn.textContent = 'Wyślij';
+    });
+  });
+
+  /* ----------------------------------------------------------
+     STOPKA
+     ---------------------------------------------------------- */
+  $('#year').textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>
