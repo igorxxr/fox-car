@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Mechanik Słubice – Warsztat Samochodowy, Wulkanizacja i Auto-Pomoc 24h | Fox-Car</title>
+<meta name="description" content="Sprawdzony mechanik samochodowy w Słubicach (ul. Wojska Polskiego 119). Warsztat, wulkanizacja, diagnostyka komputerowa i auto-pomoc 24h. Zadzwoń: 508 777 205.">
+<meta name="theme-color" content="#0B0F19">
+<meta name="format-detection" content="telephone=yes">
+<meta property="og:title" content="Mechanik Słubice – Warsztat Samochodowy i Auto-Pomoc 24h | Fox-Car">
+<meta property="og:description" content="Mechanik samochodowy, warsztat, wulkanizacja, diagnostyka komputerowa i pomoc drogowa 24h/7. Słubice, Frankfurt (Oder), A2 Świecko. Tel. 508 777 205.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23F59E0B'/%3E%3Cpath d='M22 62h56M30 62V42h26l12 14v6' fill='none' stroke='%230B0F19' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='38' cy='68' r='7' fill='%230B0F19'/%3E%3Ccircle cx='66' cy='68' r='7' fill='%230B0F19'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Fox-Car",
+  "description": "Mechanik samochodowy Słubice, pomoc drogowa i holowanie 24h/7, warsztat samochodowy, wulkanizacja i diagnostyka komputerowa w Słubicach.",
+  "telephone": "+48508777205",
+  "email": "kontakt@autoholslubice.pl",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Wojska Polskiego 115",
+    "addressLocality": "Słubice",
+    "postalCode": "69-100",
+    "addressCountry": "PL"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "areaServed": ["Słubice", "Frankfurt (Oder)", "Rzepin", "Kostrzyn nad Odrą", "Autostrada A2 – węzeł Świecko"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "bestRating": "5",
+    "reviewCount": "66"
+  }
+}
+</script>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:    '#0B0F19',
+          panel:  '#111827',
+          panel2: '#1A2336',
+          amber:  { DEFAULT: '#F59E0B', 400: '#FBBF24', 600: '#D97706' },
+          rescue: '#EA580C'
+        },
+        fontFamily: {
+          sans:    ['Inter', 'system-ui', 'sans-serif'],
+          display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  };
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { background: #0B0F19; -webkit-tap-highlight-color: transparent; text-rendering: optimizeLegibility; }
+  ::selection { background: #F59E0B; color: #0B0F19; }
+  :focus-visible { outline: 2px solid #FBBF24; outline-offset: 3px; border-radius: 8px; }
+  h1, h2, h3 { letter-spacing: -0.02em; }
+
+  /* ikony inline SVG */
+  .ic { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+  .ic-fill { fill: currentColor; stroke: none; }
+
+  /* przyciski */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .75rem; border-radius: 1rem; font-weight: 700; transition: transform .15s, box-shadow .2s, background .2s, border-color .2s; }
+  .btn:active { transform: scale(.98); }
+  .btn-call { color: #0B0F19; background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 55%, #EA580C 130%); box-shadow: 0 10px 30px -10px rgba(245,158,11,.7); }
+  .btn-call:hover { box-shadow: 0 14px 38px -8px rgba(234,88,12,.75); filter: brightness(1.06); transform: translateY(-1px); }
+  .btn-call:active { transform: scale(.98); }
+  .btn-ghost { color: #fff; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.04); }
+  .btn-ghost:hover { border-color: #F59E0B; background: rgba(245,158,11,.1); }
+
+  /* karty */
+  .card { background: #111827; border: 1px solid rgba(255,255,255,.08); border-radius: 1.5rem; transition: transform .25s, border-color .25s; }
+  .card:hover { border-color: rgba(245,158,11,.4); transform: translateY(-3px); }
+  .card-hot { border: 1.5px solid rgba(245,158,11,.7); background: linear-gradient(160deg, rgba(245,158,11,.12), #111827 55%); box-shadow: 0 25px 60px -30px rgba(245,158,11,.5); }
+  .icon-box { width: 3.25rem; height: 3.25rem; border-radius: 1rem; display: flex; align-items: center; justify-content: center; color: #F59E0B; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.25); transition: background .25s, color .25s; }
+  .card:hover .icon-box { background: #F59E0B; color: #0B0F19; }
+
+  .eyebrow { display: inline-flex; align-items: center; gap: .6rem; font-size: .75rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #F59E0B; }
+  .eyebrow::before { content: ''; width: 1.75rem; height: 2px; background: #F59E0B; }
+
+  .hazard { height: 6px; background: repeating-linear-gradient(-45deg, #F59E0B 0 14px, #0B0F19 14px 28px); }
+  .hero-bg { background: radial-gradient(60% 50% at 90% 0%, rgba(245,158,11,.16), transparent 70%), radial-gradient(45% 45% at 0% 100%, rgba(234,88,12,.08), transparent 70%), #0B0F19; }
+  .grid-lines { background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse at 75% 20%, #000, transparent 70%); mask-image: radial-gradient(ellipse at 75% 20%, #000, transparent 70%); }
+
+  .dot-list li { position: relative; padding-left: 1.5rem; }
+  .dot-list li::before { content: ''; position: absolute; left: 0; top: .55em; width: .5rem; height: .5rem; border-radius: 9999px; background: #F59E0B; }
+
+  .pb-safe { padding-bottom: calc(env(safe-area-inset-bottom) + .5rem); }
+  @media (max-width: 767px) { body { padding-bottom: 5.25rem; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  @media print { header, .mobile-bar, iframe { display: none !important; } }
+</style>
+</head>
+
+<body class="font-sans text-white antialiased overflow-x-hidden">
+
+<!-- ===================== SPRITE IKON (inline SVG) ===================== -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><polyline points="6 10 9 10 11 7 13 13 15 10 18 10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-fuel" viewBox="0 0 24 24"><path d="M3 22h12M4 9h10M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2 2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-road" viewBox="0 0 24 24"><path d="M4 19 8 5M20 19 16 5M12 6v2M12 11v2M12 16v2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2-10 5 10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></symbol>
+</svg>
+
+<a href="#uslugi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:bg-amber focus:text-ink focus:px-4 focus:py-2 focus:rounded-lg">Przejdź do treści</a>
+
+<!-- ============================================================
+     STICKY TOP BAR
+     ============================================================ -->
+<header id="header" class="sticky top-0 z-50 bg-ink/90 backdrop-blur-xl border-b border-white/10">
+  <div class="max-w-6xl mx-auto px-3 sm:px-4 h-16 flex items-center justify-between gap-2">
+
+    <a href="#top" class="flex items-center gap-2.5 min-w-0" aria-label="Fox-Car – strona główna">
+      <span class="w-10 h-10 rounded-xl bg-amber text-ink flex items-center justify-center shrink-0">
+        <svg class="ic !w-6 !h-6"><use href="#i-truck"/></svg>
+      </span>
+      <span class="leading-tight min-w-0">
+        <span class="block font-display font-extrabold text-lg tracking-tight">FOX<span class="text-amber">-</span>CAR</span>
+        <span class="hidden min-[420px]:block text-[11px] text-white/55 truncate">Autoserwis &amp; Pomoc Drogowa 24/7</span>
+      </span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/65" aria-label="Główna nawigacja">
+      <a class="hover:text-white transition" href="#uslugi">Usługi</a>
+      <a class="hover:text-white transition" href="#dlaczego">Dlaczego Fox-Car</a>
+      <a class="hover:text-white transition" href="#opinie">Opinie</a>
+      <a class="hover:text-white transition" href="#kontakt">Kontakt</a>
+    </nav>
+
+    <div class="flex items-center gap-2 sm:gap-3">
+      <div class="lang-sw hidden md:flex items-center gap-1" role="group" aria-label="Język / Sprache / Language"><button type="button" data-lang="pl" class="rounded-md px-2 py-0.5 text-[11px] font-bold border border-white/15">PL</button><button type="button" data-lang="de" class="rounded-md px-2 py-0.5 text-[11px] font-bold border border-white/15">DE</button><button type="button" data-lang="en" class="rounded-md px-2 py-0.5 text-[11px] font-bold border border-white/15">EN</button></div>
+      <span class="hidden xl:inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1.5 text-xs font-bold text-emerald-300 tracking-wide">
+        <span class="relative flex w-2.5 h-2.5">
+          <span class="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping"></span>
+          <span class="relative inline-flex w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+        </span>
+        DOSTĘPNI 24H / 7 DNI
+      </span>
+      <a href="tel:+48508777205" class="btn btn-call px-3.5 sm:px-5 py-2.5 text-sm sm:text-base whitespace-nowrap" aria-label="Zadzwoń: 508 777 205">
+        <svg class="ic !w-4 !h-4 sm:!w-5 sm:!h-5"><use href="#i-phone"/></svg>
+        508 777 205
+      </a>
+    </div>
+  </div>
+  <div class="md:hidden flex items-center justify-center gap-2 bg-emerald-400/10 border-t border-emerald-400/20 py-1.5 text-[11px] font-bold tracking-wide text-emerald-300">
+    <span class="relative flex w-2 h-2">
+      <span class="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping"></span>
+      <span class="relative inline-flex w-2 h-2 rounded-full bg-emerald-400"></span>
+    </span>
+    <span>DOSTĘPNI 24H / 7 DNI</span>
+    <div class="lang-sw flex ml-2 items-center gap-1" role="group" aria-label="Język / Sprache / Language"><button type="button" data-lang="pl" class="rounded-md px-2 py-0.5 text-[11px] font-bold border border-white/15">PL</button><button type="button" data-lang="de" class="rounded-md px-2 py-0.5 text-[11px] font-bold border border-white/15">DE</button><button type="button" data-lang="en" class="rounded-md px-2 py-0.5 text-[11px] font-bold border border-white/15">EN</button></div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero-bg relative overflow-hidden">
+  <div class="grid-lines absolute inset-0"></div>
+
+  <div class="relative max-w-6xl mx-auto px-4 pt-9 pb-14 sm:pt-20 sm:pb-24 grid lg:grid-cols-12 gap-12 items-center">
+
+    <div class="lg:col-span-7">
+      <p class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-full border border-amber/30 bg-amber/10 px-4 py-2 text-xs sm:text-sm font-semibold text-amber-400">
+        <svg class="ic !w-4 !h-4"><use href="#i-pin"/></svg>
+        Słubice • Frankfurt (Oder) • Autostrada A2 / Świecko
+      </p>
+
+      <h1 class="font-display font-extrabold text-[2.15rem] leading-[1.08] sm:text-6xl lg:text-[3.6rem] mt-5">
+        Auto-pomoc 24h, <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-rescue">Warsztat i Wulkanizacja</span> w Słubicach
+      </h1>
+
+      <p class="mt-5 text-white/70 text-base sm:text-lg max-w-xl leading-relaxed">
+        Szybki dojazd lawetą na terenie Słubic, Niemiec (Frankfurt nad Odrą) i autostrady A2. Pełny serwis mechaniczny, wulkanizacja oraz diagnostyka komputerowa na miejscu przy ul. Wojska Polskiego 115.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="tel:+48508777205" class="btn btn-call px-6 py-4 sm:px-8 sm:py-5 text-left sm:flex-1 sm:max-w-md">
+          <span class="w-12 h-12 rounded-full bg-ink/15 flex items-center justify-center shrink-0">
+            <svg class="ic !w-6 !h-6"><use href="#i-phone"/></svg>
+          </span>
+          <span class="leading-tight">
+            <span class="block text-sm sm:text-base font-bold">Zadzwoń teraz (24/7):</span>
+            <span class="block font-display font-extrabold text-2xl sm:text-3xl tracking-tight">508 777 205</span>
+          </span>
+        </a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=ul.+Wojska+Polskiego+115%2C+69-100+S%C5%82ubice" target="_blank" rel="noopener" class="btn btn-ghost px-6 py-4 sm:px-7 text-base">
+          <svg class="ic"><use href="#i-nav"/></svg>
+          Nawiguj do warsztatu
+        </a>
+      </div>
+
+      <!-- Trust bar -->
+      <ul class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-sm">
+        <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-panel/80 px-4 py-3">
+          <svg class="ic ic-fill !w-5 !h-5 text-amber"><use href="#i-star"/></svg>
+          <span><strong class="font-bold">4,5 ★</strong> <span class="text-white/60">(66 opinii w Google)</span></span>
+        </li>
+        <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-panel/80 px-4 py-3">
+          <svg class="ic !w-5 !h-5 text-amber"><use href="#i-clock"/></svg>
+          <span class="font-semibold">Czynne 24h / 7 dni w tygodniu</span>
+        </li>
+        <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-panel/80 px-4 py-3">
+          <svg class="ic !w-5 !h-5 text-amber"><use href="#i-globe"/></svg>
+          <span class="font-semibold">Obsługa PL / DE <span class="text-white/60 font-normal">(granica i A2)</span></span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Karta: co robić w awarii -->
+    <div class="hidden lg:block lg:col-span-5">
+      <div class="relative max-w-md mx-auto">
+        <div class="absolute -inset-6 rounded-full bg-amber/10 blur-3xl"></div>
+        <div class="relative card card-hot !transform-none p-8 shadow-2xl shadow-black/50">
+          <div class="flex items-center gap-3">
+            <span class="icon-box !bg-amber !text-ink"><svg class="ic !w-6 !h-6"><use href="#i-bolt"/></svg></span>
+            <div>
+              <p class="font-display font-extrabold text-xl leading-tight">Awaria na trasie?</p>
+              <p class="text-sm text-white/55">Trzy kroki, resztą zajmiemy się my</p>
+            </div>
+          </div>
+          <ol class="mt-7 space-y-5">
+            <li class="flex gap-4">
+              <span class="w-8 h-8 shrink-0 rounded-full bg-amber text-ink font-display font-extrabold flex items-center justify-center">1</span>
+              <div><p class="font-semibold">Zadzwoń: 508 777 205</p><p class="text-sm text-white/55 mt-0.5">Odbieramy całą dobę, także w weekendy i święta.</p></div>
+            </li>
+            <li class="flex gap-4">
+              <span class="w-8 h-8 shrink-0 rounded-full bg-amber text-ink font-display font-extrabold flex items-center justify-center">2</span>
+              <div><p class="font-semibold">Podaj lokalizację i model auta</p><p class="text-sm text-white/55 mt-0.5">Słubice, Frankfurt (Oder), A2 Świecko, DK29 / DK31.</p></div>
+            </li>
+            <li class="flex gap-4">
+              <span class="w-8 h-8 shrink-0 rounded-full bg-amber text-ink font-display font-extrabold flex items-center justify-center">3</span>
+              <div><p class="font-semibold">Laweta rusza do Ciebie</p><p class="text-sm text-white/55 mt-0.5">Zabezpieczamy auto i dowozimy je w bezpieczne miejsce lub do warsztatu.</p></div>
+            </li>
+          </ol>
+          <a href="tel:+48508777205" class="btn btn-call w-full mt-8 py-4 text-lg"><svg class="ic"><use href="#i-phone"/></svg> Zadzwoń 24h</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hazard"></div>
+</section>
+
+<!-- ============================================================
+     USŁUGI
+     ============================================================ -->
+<section id="uslugi" class="py-16 sm:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="max-w-2xl">
+      <p class="eyebrow">Co robimy</p>
+      <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-4 leading-[1.1]">Pomoc drogowa, warsztat i wulkanizacja <span class="text-amber">w jednym miejscu</span></h2>
+      <p class="text-white/60 mt-4 text-base sm:text-lg">Zepsute auto, przebita opona czy zwykły przegląd. Zadzwoń, a ustalimy, jak najszybciej Ci pomóc.</p>
+    </div>
+
+    <!-- Auto-pomoc (wyróżniona) -->
+    <article class="card card-hot mt-10 p-6 sm:p-9">
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="icon-box !bg-amber !text-ink"><svg class="ic !w-7 !h-7"><use href="#i-truck"/></svg></span>
+            <span class="rounded-full bg-rescue/20 border border-rescue/40 text-orange-300 px-3 py-1 text-xs font-bold tracking-wide">24H / 7 DNI</span>
+          </div>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl mt-6">Auto-pomoc i holowanie 24h/7</h3>
+          <p class="text-white/70 mt-3 leading-relaxed">Całodobowe holowanie aut osobowych i dostawczych, tanio i bezpiecznie. Zabieramy też busy i maszyny rolnicze <strong class="text-white">do 3 ton</strong>. Odpowiednio zabezpieczamy każdy przewożony pojazd, także mocno uszkodzony po wypadku, i dopilnowujemy formalności, żebyś nie musiał się o nic martwić.</p>
+          <a href="tel:+48508777205" class="btn btn-call mt-7 px-7 py-4 text-base"><svg class="ic"><use href="#i-phone"/></svg> Wezwij pomoc: 508 777 205</a>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-x-6 gap-y-3 content-start text-sm sm:text-base text-white/80">
+          <ul class="dot-list space-y-3">
+            <li>Holowanie aut osobowych i dostawczych</li>
+            <li>Busy i maszyny rolnicze do 3 ton</li>
+            <li>Wyciąganie z rowu</li>
+            <li>Awaryjne uruchamianie pojazdu</li>
+          </ul>
+          <ul class="dot-list space-y-3">
+            <li>Dowóz paliwa</li>
+            <li>Pomoc na A2 (Świecko) i w Niemczech</li>
+            <li>Transport aut kupionych online</li>
+            <li>Auta powypadkowe, bezpieczny przewóz</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <div class="mt-5 grid md:grid-cols-3 gap-5">
+
+      <article class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-wrench"/></svg></span>
+        <h3 class="font-display font-bold text-xl mt-6">Warsztat i mechanika pojazdowa</h3>
+        <p class="text-white/60 mt-3 text-sm sm:text-base">Bieżące naprawy mechaniczne bez szukania kolejnego warsztatu po holowaniu.</p>
+        <ul class="dot-list mt-5 space-y-2.5 text-sm text-white/80">
+          <li>Układ hamulcowy</li>
+          <li>Zawieszenie</li>
+          <li>Rozrządy i sprzęgła</li>
+          <li>Serwis olejowo-filtrowy</li>
+          <li>Bieżące naprawy mechaniczne</li>
+        </ul>
+      </article>
+
+      <article class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-tire"/></svg></span>
+        <h3 class="font-display font-bold text-xl mt-6">Wulkanizacja i serwis opon</h3>
+        <p class="text-white/60 mt-3 text-sm sm:text-base">Przebita opona w trasie albo sezonowa wymiana? Zadzwoń przed przyjazdem.</p>
+        <ul class="dot-list mt-5 space-y-2.5 text-sm text-white/80">
+          <li>Sezonowa wymiana opon</li>
+          <li>Wyważanie kół</li>
+          <li>Naprawa przebitego ogumienia</li>
+          <li>Pomoc przy awarii opony w trasie</li>
+        </ul>
+      </article>
+
+      <article class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-scan"/></svg></span>
+        <h3 class="font-display font-bold text-xl mt-6">Diagnostyka komputerowa</h3>
+        <p class="text-white/60 mt-3 text-sm sm:text-base">Znajdujemy przyczynę usterki, także z dojazdem do klienta.</p>
+        <ul class="dot-list mt-5 space-y-2.5 text-sm text-white/80">
+          <li>Odczyt i kasowanie błędów</li>
+          <li>Diagnostyka silnika i elektroniki</li>
+          <li>ABS / ESP</li>
+          <li>Kasowanie inspekcji (przeglądów serwisowych)</li>
+          <li>Diagnostyka z dojazdem do klienta</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DLACZEGO FOX-CAR
+     ============================================================ -->
+<section id="dlaczego" class="py-16 sm:py-24 bg-panel/60 border-y border-white/[.07]">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="max-w-2xl">
+      <p class="eyebrow">Dlaczego Fox-Car</p>
+      <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-4 leading-[1.1]">Dlaczego kierowcy <span class="text-amber">wybierają nas</span></h2>
+    </div>
+
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-road"/></svg></span>
+        <h3 class="font-display font-bold text-lg mt-5">Przy granicy i węźle A2</h3>
+        <p class="text-sm text-white/60 mt-2.5 leading-relaxed">Jesteśmy w Słubicach, tuż przy granicy z Niemcami i blisko węzła Świecko. Obsługujemy też Frankfurt (Oder), Rzepin, Kostrzyn nad Odrą oraz DK29 i DK31.</p>
+      </div>
+      <div class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-layers"/></svg></span>
+        <h3 class="font-display font-bold text-lg mt-5">Wszystko w jednym miejscu</h3>
+        <p class="text-sm text-white/60 mt-2.5 leading-relaxed">Holowanie, naprawa i wulkanizacja pod jednym adresem: ul. Wojska Polskiego 115. Jeden telefon zamiast szukania kilku firm.</p>
+      </div>
+      <div class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-cal"/></svg></span>
+        <h3 class="font-display font-bold text-lg mt-5">24/7, także w weekendy i święta</h3>
+        <p class="text-sm text-white/60 mt-2.5 leading-relaxed">Awarie nie wybierają godziny. Pod numerem 508 777 205 odbieramy całą dobę, siedem dni w tygodniu.</p>
+      </div>
+      <div class="card p-7">
+        <span class="icon-box"><svg class="ic !w-6 !h-6"><use href="#i-shield"/></svg></span>
+        <h3 class="font-display font-bold text-lg mt-5">Bezpieczny transport i formalności</h3>
+        <p class="text-sm text-white/60 mt-2.5 leading-relaxed">Odpowiednio zabezpieczamy każdy pojazd i dopilnowujemy formalności. Podchodzimy indywidualnie do każdego klienta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OPINIE GOOGLE
+     ============================================================ -->
+<section id="opinie" class="py-16 sm:py-24">
+  <div class="max-w-4xl mx-auto px-4">
+
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="eyebrow justify-center">Opinie z Google</p>
+      <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-4 leading-[1.1]">Co o nas <span class="text-amber">piszą kierowcy</span></h2>
+    </div>
+
+    <div class="card !transform-none hover:!transform-none mt-10 p-7 sm:p-10 flex flex-col sm:flex-row items-center gap-8 sm:gap-12">
+      <div class="text-center sm:text-left shrink-0">
+        <p class="font-display font-extrabold text-7xl leading-none text-amber">4,5<span class="text-3xl text-white/40 font-bold"> / 5</span></p>
+        <div class="relative inline-flex mt-4 text-white/15" role="img" aria-label="Ocena 4,5 na 5 gwiazdek">
+          <span class="flex gap-0.5">
+            <svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg>
+          </span>
+          <span class="absolute inset-y-0 left-0 overflow-hidden text-amber" style="width:90%">
+            <span class="flex w-max gap-0.5">
+              <svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg><svg class="ic ic-fill !w-7 !h-7"><use href="#i-star"/></svg>
+            </span>
+          </span>
+        </div>
+        <p class="mt-3 text-sm text-white/60">na podstawie <strong class="text-white">66 opinii</strong> klientów w Google</p>
+      </div>
+
+      <div class="flex-1 text-center sm:text-left">
+        <p class="text-white/75 leading-relaxed">Najlepiej zobaczyć prawdziwe opinie kierowców, którzy korzystali z naszej pomocy drogowej, warsztatu i wulkanizacji. Czytasz je bezpośrednio w Google, bez naszej edycji.</p>
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Fox-Car+ul.+Wojska+Polskiego+115+S%C5%82ubice" target="_blank" rel="noopener" class="btn btn-call px-6 py-3.5">
+            <svg class="ic ic-fill !w-5 !h-5"><use href="#i-star"/></svg> Czytaj opinie w Google
+          </a>
+          <a href="tel:+48508777205" class="btn btn-ghost px-6 py-3.5"><svg class="ic"><use href="#i-phone"/></svg> Zadzwoń</a>
+        </div>
+      </div>
+    </div>
+
+    <!--
+      Miejsce na prawdziwe opinie z Google (skopiuj dosłownie, z imieniem autora, za jego zgodą / zgodnie z regulaminem Google):
+
+      <figure class="card p-7">
+        <blockquote class="text-white/85 leading-relaxed">„…treść opinii…”</blockquote>
+        <figcaption class="mt-4 text-sm text-white/55">Imię N. · opinia w Google</figcaption>
+      </figure>
+    -->
+  </div>
+</section>
+
+<!-- ============================================================
+     LOKALIZACJA I KONTAKT
+     ============================================================ -->
+<section id="kontakt" class="py-16 sm:py-24 bg-panel/60 border-t border-white/[.07]">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <div class="max-w-2xl">
+      <p class="eyebrow">Lokalizacja i kontakt</p>
+      <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-4 leading-[1.1]">Znajdziesz nas <span class="text-amber">przy ul. Wojska Polskiego 115</span></h2>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-5 gap-6">
+
+      <div class="lg:col-span-2 space-y-5">
+        <div class="card !transform-none hover:!transform-none p-7">
+          <ul class="space-y-5">
+            <li class="flex gap-4">
+              <span class="icon-box !w-11 !h-11"><svg class="ic"><use href="#i-pin"/></svg></span>
+              <div><p class="text-xs uppercase tracking-widest text-white/45 font-semibold">Adres</p><p class="font-semibold mt-1">ul. Wojska Polskiego 115<br>69-100 Słubice</p></div>
+            </li>
+            <li class="flex gap-4">
+              <span class="icon-box !w-11 !h-11"><svg class="ic"><use href="#i-clock"/></svg></span>
+              <div>
+                <p class="text-xs uppercase tracking-widest text-white/45 font-semibold">Godziny otwarcia</p>
+                <p class="font-semibold mt-1">24h / 7 dni w tygodniu</p>
+                <p class="text-sm text-white/55 mt-1">Pomoc drogowa i holowanie 24/7. Warsztat i wulkanizacja: prosimy o wcześniejszy kontakt telefoniczny.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span class="icon-box !w-11 !h-11"><svg class="ic"><use href="#i-mail"/></svg></span>
+              <div><p class="text-xs uppercase tracking-widest text-white/45 font-semibold">E-mail</p><a href="mailto:kontakt@autoholslubice.pl" class="font-semibold mt-1 inline-block break-all hover:text-amber transition">kontakt@autoholslubice.pl</a></div>
+            </li>
+          </ul>
+
+          <div class="mt-7 grid gap-3">
+            <a href="tel:+48508777205" class="btn btn-call py-4 text-lg"><svg class="ic"><use href="#i-phone"/></svg> 508 777 205</a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=ul.+Wojska+Polskiego+115%2C+69-100+S%C5%82ubice" target="_blank" rel="noopener" class="btn btn-ghost py-3.5"><svg class="ic"><use href="#i-nav"/></svg> Otwórz trasę w Mapach Google</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-3 card !transform-none hover:!transform-none overflow-hidden min-h-[320px]">
+        <iframe
+          title="Mapa dojazdu – Fox-Car, ul. Wojska Polskiego 115, Słubice"
+          src="https://maps.google.com/maps?q=ul.+Wojska+Polskiego+115,+69-100+S%C5%82ubice&amp;hl=pl&amp;z=15&amp;output=embed"
+          class="w-full h-full min-h-[320px] sm:min-h-[420px] block border-0 [filter:invert(.9)_hue-rotate(180deg)_saturate(.7)_brightness(.95)]"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     STOPKA
+     ============================================================ -->
+<footer class="bg-ink border-t border-white/[.08]">
+  <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+    <div>
+      <p class="font-display font-extrabold text-xl tracking-tight">FOX<span class="text-amber">-</span>CAR</p>
+      <p class="text-sm text-white/50 mt-1">Warsztat • Autoserwis • Wulkanizacja • Auto-pomoc 24h/7</p>
+      <p class="text-sm text-white/50">ul. Wojska Polskiego 115, 69-100 Słubice</p>
+    </div>
+    <a href="tel:+48508777205" class="btn btn-call px-6 py-3.5 self-start md:self-auto"><svg class="ic"><use href="#i-phone"/></svg> 508 777 205</a>
+  </div>
+  <div class="border-t border-white/[.07] py-5 text-center text-xs text-white/35 px-4">
+    © <span id="year">2026</span> Fox-Car. Wszelkie prawa zastrzeżone.
+  </div>
+</footer>
+
+<!-- ============================================================
+     STICKY BOTTOM MOBILE BAR
+     ============================================================ -->
+<div class="mobile-bar md:hidden fixed bottom-0 inset-x-0 z-50 bg-ink/95 backdrop-blur border-t border-white/10 px-3 pt-2 pb-safe">
+  <div class="grid grid-cols-[2fr_1fr] gap-2">
+    <a href="tel:+48508777205" class="btn btn-call py-3.5 text-lg" aria-label="Zadzwoń 24h: 508 777 205">
+      <svg class="ic !w-6 !h-6"><use href="#i-phone"/></svg> Zadzwoń 24h
+    </a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=ul.+Wojska+Polskiego+115%2C+69-100+S%C5%82ubice" target="_blank" rel="noopener" class="btn btn-ghost py-3.5 text-sm" aria-label="Mapa i dojazd">
+      <svg class="ic"><use href="#i-nav"/></svg> Mapa
+    </a>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+  })();
+</script>
+<style>.lang-sw button[aria-pressed="true"]{background:#F59E0B;color:#0B0F19;border-color:#F59E0B}</style>
+<script>
+(function(){
+var D={"Przejdź do treści": ["Zum Inhalt springen", "Skip to content"], "Autoserwis & Pomoc Drogowa 24/7": ["Autoservice & Pannenhilfe 24/7", "Car Service & Roadside Help 24/7"], "Usługi": ["Leistungen", "Services"], "Dlaczego Fox-Car": ["Warum Fox-Car", "Why Fox-Car"], "Opinie": ["Bewertungen", "Reviews"], "Kontakt": ["Kontakt", "Contact"], "DOSTĘPNI 24H / 7 DNI": ["24/7 ERREICHBAR", "AVAILABLE 24/7"], "Słubice • Frankfurt (Oder) • Autostrada A2 / Świecko": ["Słubice • Frankfurt (Oder) • Autobahn A2 / Świecko", "Słubice • Frankfurt (Oder) • A2 Motorway / Świecko"], "Auto-pomoc 24h,": ["Pannenhilfe 24h,", "24h roadside help,"], "Warsztat i Wulkanizacja": ["Werkstatt und Reifenservice", "Workshop and Tyre Service"], "w Słubicach": ["in Słubice", "in Słubice"], "Szybki dojazd lawetą na terenie Słubic, Niemiec (Frankfurt nad Odrą) i autostrady A2. Pełny serwis mechaniczny, wulkanizacja oraz diagnostyka komputerowa na miejscu przy ul. Wojska Polskiego 115.": ["Schneller Abschleppdienst in Słubice, in Deutschland (Frankfurt/Oder) und auf der A2. Mechanikservice, Reifenservice und Computerdiagnose vor Ort, ul. Wojska Polskiego 115.", "Fast tow truck service in Słubice, Germany (Frankfurt/Oder) and on the A2. Full mechanical, tyre and diagnostic service at ul. Wojska Polskiego 115."], "Zadzwoń teraz (24/7):": ["Jetzt anrufen (24/7):", "Call now (24/7):"], "Nawiguj do warsztatu": ["Route zur Werkstatt", "Navigate to workshop"], "(66 opinii w Google)": ["(66 Google-Bewertungen)", "(66 Google reviews)"], "Czynne 24h / 7 dni w tygodniu": ["24/7 geöffnet", "Open 24/7"], "Obsługa PL / DE": ["Service PL / DE", "Service in PL / DE"], "(granica i A2)": ["(Grenze und A2)", "(border and A2)"], "Awaria na trasie?": ["Panne unterwegs?", "Breakdown on the road?"], "Trzy kroki, resztą zajmiemy się my": ["Drei Schritte, den Rest erledigen wir", "Three steps, we handle the rest"], "Zadzwoń: 508 777 205": ["Anrufen: +48 508 777 205", "Call: +48 508 777 205"], "Odbieramy całą dobę, także w weekendy i święta.": ["Rund um die Uhr, auch an Wochenenden und Feiertagen.", "We answer day and night, including weekends and holidays."], "Podaj lokalizację i model auta": ["Standort und Automodell nennen", "Give your location and car model"], "Laweta rusza do Ciebie": ["Der Abschleppwagen fährt los", "The tow truck heads your way"], "Zabezpieczamy auto i dowozimy je w bezpieczne miejsce lub do warsztatu.": ["Wir sichern das Auto und bringen es an einen sicheren Ort oder in die Werkstatt.", "We secure your car and take it to a safe place or the workshop."], "Zadzwoń 24h": ["24h anrufen", "Call 24h"], "Co robimy": ["Was wir tun", "What we do"], "Pomoc drogowa, warsztat i wulkanizacja": ["Pannenhilfe, Werkstatt und Reifenservice", "Roadside help, workshop and tyre service"], "w jednym miejscu": ["an einem Ort", "in one place"], "Zepsute auto, przebita opona czy zwykły przegląd. Zadzwoń, a ustalimy, jak najszybciej Ci pomóc.": ["Defektes Auto, platter Reifen oder Inspektion. Rufen Sie an, wir klären, wie wir schnell helfen.", "Broken car, flat tyre or a routine check. Call us and we will find the fastest way to help."], "24H / 7 DNI": ["24/7", "24/7"], "Auto-pomoc i holowanie 24h/7": ["Pannenhilfe und Abschleppen 24/7", "Roadside help and towing 24/7"], "Całodobowe holowanie aut osobowych i dostawczych, tanio i bezpiecznie. Zabieramy też busy i maszyny rolnicze": ["Abschleppen von Pkw und Transportern rund um die Uhr, günstig und sicher. Wir transportieren auch Busse und Landmaschinen", "Round-the-clock towing of cars and vans, affordable and safe. We also carry minibuses and farm machinery"], "do 3 ton": ["bis 3 Tonnen", "up to 3 tonnes"], ". Odpowiednio zabezpieczamy każdy przewożony pojazd, także mocno uszkodzony po wypadku, i dopilnowujemy formalności, żebyś nie musiał się o nic martwić.": [". Jedes Fahrzeug wird richtig gesichert, auch stark beschädigte Unfallwagen, und wir kümmern uns um die Formalitäten.", ". Every vehicle is properly secured, even badly damaged ones, and we take care of the paperwork."], "Wezwij pomoc: 508 777 205": ["Hilfe rufen: +48 508 777 205", "Get help: +48 508 777 205"], "Holowanie aut osobowych i dostawczych": ["Abschleppen von Pkw und Transportern", "Car and van towing"], "Busy i maszyny rolnicze do 3 ton": ["Busse und Landmaschinen bis 3 t", "Minibuses and farm machinery up to 3 t"], "Wyciąganie z rowu": ["Bergung aus dem Graben", "Pulling out of ditches"], "Awaryjne uruchamianie pojazdu": ["Starthilfe", "Emergency starting"], "Dowóz paliwa": ["Kraftstofflieferung", "Fuel delivery"], "Pomoc na A2 (Świecko) i w Niemczech": ["Hilfe auf der A2 (Świecko) und in Deutschland", "Help on the A2 (Świecko) and in Germany"], "Transport aut kupionych online": ["Transport online gekaufter Autos", "Transport of cars bought online"], "Auta powypadkowe, bezpieczny przewóz": ["Sicherer Transport von Unfallwagen", "Safe transport of accident cars"], "Warsztat i mechanika pojazdowa": ["Werkstatt und Kfz-Mechanik", "Workshop and car mechanics"], "Bieżące naprawy mechaniczne bez szukania kolejnego warsztatu po holowaniu.": ["Reparaturen ohne Suche nach einer weiteren Werkstatt.", "Repairs without looking for another workshop after towing."], "Układ hamulcowy": ["Bremsanlage", "Brakes"], "Zawieszenie": ["Fahrwerk", "Suspension"], "Rozrządy i sprzęgła": ["Steuertrieb und Kupplung", "Timing and clutches"], "Serwis olejowo-filtrowy": ["Öl- und Filterservice", "Oil and filter service"], "Bieżące naprawy mechaniczne": ["Laufende Reparaturen", "General repairs"], "Wulkanizacja i serwis opon": ["Reifenservice", "Tyre repair and service"], "Przebita opona w trasie albo sezonowa wymiana? Zadzwoń przed przyjazdem.": ["Reifenpanne oder saisonaler Wechsel? Bitte vorher anrufen.", "Flat tyre or seasonal change? Call before you come."], "Sezonowa wymiana opon": ["Saisonaler Reifenwechsel", "Seasonal tyre change"], "Wyważanie kół": ["Auswuchten", "Wheel balancing"], "Naprawa przebitego ogumienia": ["Reparatur platter Reifen", "Puncture repair"], "Pomoc przy awarii opony w trasie": ["Hilfe bei Reifenpanne unterwegs", "Roadside tyre help"], "Diagnostyka komputerowa": ["Computerdiagnose", "Computer diagnostics"], "Znajdujemy przyczynę usterki, także z dojazdem do klienta.": ["Wir finden die Fehlerursache, auch beim Kunden vor Ort.", "We find the cause of the fault, also at your location."], "Odczyt i kasowanie błędów": ["Fehler auslesen und löschen", "Reading and clearing fault codes"], "Diagnostyka silnika i elektroniki": ["Motor- und Elektronikdiagnose", "Engine and electronics diagnostics"], "Kasowanie inspekcji (przeglądów serwisowych)": ["Service-Intervall zurücksetzen", "Service reminder reset"], "Diagnostyka z dojazdem do klienta": ["Mobile Diagnose beim Kunden", "Mobile diagnostics"], "Dlaczego kierowcy": ["Warum Fahrer", "Why drivers"], "wybierają nas": ["uns wählen", "choose us"], "Przy granicy i węźle A2": ["An der Grenze und der A2", "Near the border and the A2"], "Jesteśmy w Słubicach, tuż przy granicy z Niemcami i blisko węzła Świecko. Obsługujemy też Frankfurt (Oder), Rzepin, Kostrzyn nad Odrą oraz DK29 i DK31.": ["Wir sind in Słubice an der deutschen Grenze, nahe Świecko. Auch in Frankfurt (Oder), Rzepin, Kostrzyn sowie auf DK29 und DK31.", "We are in Słubice by the German border, near Świecko. We also cover Frankfurt (Oder), Rzepin, Kostrzyn, DK29 and DK31."], "Wszystko w jednym miejscu": ["Alles an einem Ort", "Everything in one place"], "Holowanie, naprawa i wulkanizacja pod jednym adresem: ul. Wojska Polskiego 115. Jeden telefon zamiast szukania kilku firm.": ["Abschleppen, Reparatur und Reifenservice unter einer Adresse: ul. Wojska Polskiego 115. Ein Anruf genügt.", "Towing, repair and tyre service at one address: ul. Wojska Polskiego 115. One call is enough."], "24/7, także w weekendy i święta": ["24/7, auch an Wochenenden und Feiertagen", "24/7, weekends and holidays too"], "Awarie nie wybierają godziny. Pod numerem 508 777 205 odbieramy całą dobę, siedem dni w tygodniu.": ["Pannen kennen keine Uhrzeit. Unter +48 508 777 205 sind wir rund um die Uhr erreichbar.", "Breakdowns happen any time. We answer +48 508 777 205 day and night."], "Bezpieczny transport i formalności": ["Sicherer Transport und Formalitäten", "Safe transport and paperwork"], "Odpowiednio zabezpieczamy każdy pojazd i dopilnowujemy formalności. Podchodzimy indywidualnie do każdego klienta.": ["Wir sichern jedes Fahrzeug und kümmern uns um die Formalitäten. Jeder Kunde wird individuell betreut.", "We secure every vehicle and handle the paperwork. Every customer gets individual attention."], "Opinie z Google": ["Google-Bewertungen", "Google reviews"], "Co o nas": ["Was Fahrer", "What drivers"], "piszą kierowcy": ["über uns schreiben", "say about us"], "na podstawie": ["basierend auf", "based on"], "66 opinii": ["66 Bewertungen", "66 reviews"], "klientów w Google": ["von Kunden bei Google", "from customers on Google"], "Najlepiej zobaczyć prawdziwe opinie kierowców, którzy korzystali z naszej pomocy drogowej, warsztatu i wulkanizacji. Czytasz je bezpośrednio w Google, bez naszej edycji.": ["Lesen Sie echte Bewertungen unserer Kunden direkt bei Google, von uns unbearbeitet.", "See real reviews from our customers directly on Google, unedited by us."], "Czytaj opinie w Google": ["Bewertungen bei Google lesen", "Read Google reviews"], "Zadzwoń": ["Anrufen", "Call"], "Lokalizacja i kontakt": ["Standort und Kontakt", "Location and contact"], "Znajdziesz nas": ["Sie finden uns", "Find us"], "przy ul. Wojska Polskiego 115": ["in der ul. Wojska Polskiego 115", "at ul. Wojska Polskiego 115"], "Adres": ["Adresse", "Address"], "Godziny otwarcia": ["Öffnungszeiten", "Opening hours"], "24h / 7 dni w tygodniu": ["24 Stunden / 7 Tage", "24 hours, 7 days a week"], "Pomoc drogowa i holowanie 24/7. Warsztat i wulkanizacja: prosimy o wcześniejszy kontakt telefoniczny.": ["Pannenhilfe und Abschleppen 24/7. Werkstatt und Reifenservice: bitte vorher anrufen.", "Roadside help and towing 24/7. Workshop and tyre service: please call ahead."], "Otwórz trasę w Mapach Google": ["Route in Google Maps öffnen", "Open route in Google Maps"], "Warsztat • Autoserwis • Wulkanizacja • Auto-pomoc 24h/7": ["Werkstatt • Autoservice • Reifen • Pannenhilfe 24/7", "Workshop • Car Service • Tyres • Roadside Help 24/7"], "Fox-Car. Wszelkie prawa zastrzeżone.": ["Fox-Car. Alle Rechte vorbehalten.", "Fox-Car. All rights reserved."], "Mapa": ["Karte", "Map"]};
+var nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+while((n=w.nextNode())){var k=n.nodeValue.replace(/\s+/g,' ').trim();if(D.hasOwnProperty(k))nodes.push([n,n.nodeValue,k]);}
+function set(l){
+ if(l!=='de'&&l!=='en')l='pl';
+ nodes.forEach(function(x){var o=x[1];x[0].nodeValue=l==='pl'?o:o.match(/^\s*/)[0]+D[x[2]][l==='de'?0:1]+o.match(/\s*$/)[0];});
+ document.documentElement.lang=l;
+ document.querySelectorAll('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l));});
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){set(b.dataset.lang)}});
+var s;try{s=localStorage.getItem('lang')}catch(e){}
+set(s);
+})();
+</script>
+</body>
+</html>
